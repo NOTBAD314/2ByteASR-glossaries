@@ -1,0 +1,1111 @@
+{
+ "schema": 1,
+ "id": "roco-kingdom-world",
+ "game": "洛克王国：世界",
+ "title": "洛克王国：世界",
+ "version": 1,
+ "authors": [],
+ "license": "CC0-1.0",
+ "note": "含实况里核对过的误听改字规则；S4「月涌狂想」新精灵已收录。",
+ "updated": "2026-10-17",
+ "mappings": [
+  {
+   "from": "仪式镇",
+   "to": "仪式镇",
+   "category": "地点"
+  },
+  {
+   "from": "倾斜",
+   "to": "倾泻",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "倾泻",
+   "to": "倾泻",
+   "category": "游戏术语"
+  },
+  {
+   "from": "清线",
+   "to": "倾泻",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "光合",
+   "to": "光合",
+   "category": "游戏术语"
+  },
+  {
+   "from": "光盒",
+   "to": "光合",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "光合治愈",
+   "to": "光合治愈",
+   "category": "游戏术语"
+  },
+  {
+   "from": "光合球",
+   "to": "光合球",
+   "category": "物品"
+  },
+  {
+   "from": "兵点",
+   "to": "冰点",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "冰点",
+   "to": "冰点",
+   "category": "游戏术语"
+  },
+  {
+   "from": "分光水晶",
+   "to": "分光水晶",
+   "category": "货币"
+  },
+  {
+   "from": "力争",
+   "to": "力增",
+   "category": "玩家用语",
+   "verified_audio": true
+  },
+  {
+   "from": "力增",
+   "to": "力增",
+   "category": "玩家用语"
+  },
+  {
+   "from": "力针",
+   "to": "力增",
+   "category": "玩家用语",
+   "verified_audio": true
+  },
+  {
+   "from": "立针",
+   "to": "力增",
+   "category": "玩家用语",
+   "verified_audio": true
+  },
+  {
+   "from": "力量增效",
+   "to": "力量增效",
+   "category": "游戏术语"
+  },
+  {
+   "from": "卡洛西亚",
+   "to": "卡洛西亚",
+   "category": "地点"
+  },
+  {
+   "from": "他二重",
+   "to": "卡瓦重",
+   "category": "角色",
+   "verified_audio": true
+  },
+  {
+   "from": "卡瓦重",
+   "to": "卡瓦重",
+   "category": "角色"
+  },
+  {
+   "from": "叠势",
+   "to": "叠势",
+   "category": "游戏术语"
+  },
+  {
+   "from": "叠式",
+   "to": "叠势",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "蝶式",
+   "to": "叠势",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "可可丰收节",
+   "to": "可可丰收节",
+   "category": "活动"
+  },
+  {
+   "from": "可可果球",
+   "to": "可可果球",
+   "category": "物品"
+  },
+  {
+   "from": "下推",
+   "to": "吓退",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "下退",
+   "to": "吓退",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "吓退",
+   "to": "吓退",
+   "category": "游戏术语"
+  },
+  {
+   "from": "听桥",
+   "to": "听桥",
+   "category": "游戏术语"
+  },
+  {
+   "from": "命定花种",
+   "to": "命定花种",
+   "category": "活动"
+  },
+  {
+   "from": "咕噜球",
+   "to": "咕噜球",
+   "category": "物品"
+  },
+  {
+   "from": "吃菠萝",
+   "to": "嗜波螺",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "嗜波罗",
+   "to": "嗜波螺",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "嗜波螺",
+   "to": "嗜波螺",
+   "category": "游戏术语"
+  },
+  {
+   "from": "嗜菠萝",
+   "to": "嗜波螺",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "四波罗",
+   "to": "嗜波螺",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "四波螺",
+   "to": "嗜波螺",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "噩梦枷锁",
+   "to": "噩梦枷锁",
+   "category": "活动"
+  },
+  {
+   "from": "圣凯布米龙",
+   "to": "圣凯布米龙",
+   "category": "角色"
+  },
+  {
+   "from": "地刺",
+   "to": "地刺",
+   "category": "游戏术语"
+  },
+  {
+   "from": "地五队",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "地武队",
+   "to": "地武队",
+   "category": "游戏术语"
+  },
+  {
+   "from": "帝五队",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "帝武队",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "弟五队",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "第五堆",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "第五对",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "第五队",
+   "to": "地武队",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "夜宵",
+   "to": "夜枭",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "夜枭",
+   "to": "夜枭",
+   "category": "游戏术语"
+  },
+  {
+   "from": "失重漂浮",
+   "to": "失重漂浮",
+   "category": "机制"
+  },
+  {
+   "from": "失重球",
+   "to": "失重球",
+   "category": "物品"
+  },
+  {
+   "from": "奇异血脉",
+   "to": "奇异血脉",
+   "category": "机制"
+  },
+  {
+   "from": "威廉古堡",
+   "to": "威廉古堡",
+   "category": "地点"
+  },
+  {
+   "from": "小浣蛋",
+   "to": "小浣蛋",
+   "category": "角色"
+  },
+  {
+   "from": "尤里克",
+   "to": "尤里克",
+   "category": "角色"
+  },
+  {
+   "from": "巨人裂谷",
+   "to": "巨人裂谷",
+   "category": "地点"
+  },
+  {
+   "from": "布灵",
+   "to": "布灵",
+   "category": "角色"
+  },
+  {
+   "from": "布灵布灵",
+   "to": "布灵布灵",
+   "category": "角色"
+  },
+  {
+   "from": "幸运惊喜盒",
+   "to": "幸运惊喜盒",
+   "category": "活动"
+  },
+  {
+   "from": "幽铃",
+   "to": "幽铃",
+   "category": "角色"
+  },
+  {
+   "from": "异色",
+   "to": "异色",
+   "category": "机制"
+  },
+  {
+   "from": "彩虹独角兽",
+   "to": "彩虹独角兽",
+   "category": "游戏术语"
+  },
+  {
+   "from": "影袭",
+   "to": "影袭",
+   "category": "游戏术语"
+  },
+  {
+   "from": "隐袭",
+   "to": "影袭",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "怨不到",
+   "to": "愿不到",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "愿不到",
+   "to": "愿不到",
+   "category": "游戏术语"
+  },
+  {
+   "from": "怨力",
+   "to": "愿力",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "愿力",
+   "to": "愿力",
+   "category": "游戏术语"
+  },
+  {
+   "from": "愿力冲击",
+   "to": "愿力冲击",
+   "category": "游戏术语"
+  },
+  {
+   "from": "折射",
+   "to": "折射",
+   "category": "游戏术语"
+  },
+  {
+   "from": "抽之",
+   "to": "抽枝",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "抽支",
+   "to": "抽枝",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "抽枝",
+   "to": "抽枝",
+   "category": "游戏术语"
+  },
+  {
+   "from": "抽汁",
+   "to": "抽枝",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "抽职",
+   "to": "抽枝",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "抽脂",
+   "to": "抽枝",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "持续高温",
+   "to": "持续高温",
+   "category": "游戏术语"
+  },
+  {
+   "from": "挂树洞",
+   "to": "挂速冻",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "挂速冻",
+   "to": "挂速冻",
+   "category": "游戏术语"
+  },
+  {
+   "from": "摇铃魔偶",
+   "to": "摇铃魔偶",
+   "category": "角色"
+  },
+  {
+   "from": "新月狼灵",
+   "to": "新月狼灵",
+   "category": "角色"
+  },
+  {
+   "from": "新月鹭",
+   "to": "新月鹭",
+   "category": "角色"
+  },
+  {
+   "from": "星光对决",
+   "to": "星光对决",
+   "category": "活动"
+  },
+  {
+   "from": "星星眼",
+   "to": "星星眼",
+   "category": "角色"
+  },
+  {
+   "from": "星陨流光",
+   "to": "星陨流光",
+   "category": "机制"
+  },
+  {
+   "from": "智辉章脑",
+   "to": "智辉章脑",
+   "category": "角色"
+  },
+  {
+   "from": "暗夜拾光",
+   "to": "暗夜拾光",
+   "category": "活动"
+  },
+  {
+   "from": "暗夜颅主",
+   "to": "暗夜颅主",
+   "category": "游戏术语"
+  },
+  {
+   "from": "月使鹭纳",
+   "to": "月使鹭纳",
+   "category": "角色"
+  },
+  {
+   "from": "月涌代币",
+   "to": "月涌代币",
+   "category": "货币"
+  },
+  {
+   "from": "月涌棱镜球",
+   "to": "月涌棱镜球",
+   "category": "物品"
+  },
+  {
+   "from": "月涌狂想",
+   "to": "月涌狂想",
+   "category": "活动"
+  },
+  {
+   "from": "月辉鹭",
+   "to": "月辉鹭",
+   "category": "角色"
+  },
+  {
+   "from": "月陨星",
+   "to": "月陨星",
+   "category": "机制"
+  },
+  {
+   "from": "月面",
+   "to": "月面",
+   "category": "地点"
+  },
+  {
+   "from": "未完虫",
+   "to": "未完虫",
+   "category": "角色"
+  },
+  {
+   "from": "果实立方人",
+   "to": "果实立方人",
+   "category": "角色"
+  },
+  {
+   "from": "格里芬",
+   "to": "格里芬",
+   "category": "角色"
+  },
+  {
+   "from": "七七陛下",
+   "to": "棋绮后",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "奇迹陛下",
+   "to": "棋绮后",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "棋绮后",
+   "to": "棋绮后",
+   "category": "游戏术语"
+  },
+  {
+   "from": "琪琪陛下",
+   "to": "棋绮后",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "棱镜球",
+   "to": "棱镜球",
+   "category": "物品"
+  },
+  {
+   "from": "水泡盾",
+   "to": "水泡盾",
+   "category": "游戏术语"
+  },
+  {
+   "from": "水炮",
+   "to": "水炮",
+   "category": "游戏术语"
+  },
+  {
+   "from": "污染血脉",
+   "to": "污染血脉",
+   "category": "机制"
+  },
+  {
+   "from": "没废",
+   "to": "没费",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "没费",
+   "to": "没费",
+   "category": "游戏术语"
+  },
+  {
+   "from": "洗礼",
+   "to": "洗礼",
+   "category": "游戏术语"
+  },
+  {
+   "from": "洛克王国",
+   "to": "洛克王国",
+   "category": "游戏术语"
+  },
+  {
+   "from": "洛克贝",
+   "to": "洛克贝",
+   "category": "货币"
+  },
+  {
+   "from": "洛克里安",
+   "to": "洛克里安",
+   "category": "地点"
+  },
+  {
+   "from": "测风蝉",
+   "to": "测风蝉",
+   "category": "角色"
+  },
+  {
+   "from": "润泽",
+   "to": "润泽",
+   "category": "游戏术语"
+  },
+  {
+   "from": "淘晶镇",
+   "to": "淘晶镇",
+   "category": "地点"
+  },
+  {
+   "from": "淬火",
+   "to": "淬火",
+   "category": "游戏术语"
+  },
+  {
+   "from": "深渊蛙",
+   "to": "深渊蛙",
+   "category": "游戏术语"
+  },
+  {
+   "from": "灵碎",
+   "to": "灵碎",
+   "category": "物品"
+  },
+  {
+   "from": "炫彩",
+   "to": "炫彩",
+   "category": "机制"
+  },
+  {
+   "from": "泡米花",
+   "to": "炮米花",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "炮米花",
+   "to": "炮米花",
+   "category": "游戏术语"
+  },
+  {
+   "from": "爆米花",
+   "to": "炮米花",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "烈焰狂战士",
+   "to": "烈焰狂战士",
+   "category": "Boss"
+  },
+  {
+   "from": "热力勋印",
+   "to": "热力勋印",
+   "category": "货币"
+  },
+  {
+   "from": "热团团",
+   "to": "热团团",
+   "category": "角色"
+  },
+  {
+   "from": "焰米龙",
+   "to": "焰米龙",
+   "category": "角色"
+  },
+  {
+   "from": "狂欢怪谈",
+   "to": "狂欢怪谈",
+   "category": "活动"
+  },
+  {
+   "from": "狂欢棱镜球",
+   "to": "狂欢棱镜球",
+   "category": "物品"
+  },
+  {
+   "from": "玳塔",
+   "to": "玳塔",
+   "category": "角色"
+  },
+  {
+   "from": "玳龟",
+   "to": "玳龟",
+   "category": "角色"
+  },
+  {
+   "from": "画间沉铁兽",
+   "to": "画间沉铁兽",
+   "category": "游戏术语"
+  },
+  {
+   "from": "眠枭之星",
+   "to": "眠枭之星",
+   "category": "物品"
+  },
+  {
+   "from": "眠枭庇护所",
+   "to": "眠枭庇护所",
+   "category": "机制"
+  },
+  {
+   "from": "短绒",
+   "to": "短绒",
+   "category": "游戏术语"
+  },
+  {
+   "from": "短荣",
+   "to": "短绒",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "稻草人",
+   "to": "稻草人",
+   "category": "角色"
+  },
+  {
+   "from": "章脑丸",
+   "to": "章脑丸",
+   "category": "角色"
+  },
+  {
+   "from": "精灵童话",
+   "to": "精灵童话",
+   "category": "活动"
+  },
+  {
+   "from": "织梦棱镜球",
+   "to": "织梦棱镜球",
+   "category": "物品"
+  },
+  {
+   "from": "结晶森林",
+   "to": "结晶森林",
+   "category": "地点"
+  },
+  {
+   "from": "绝缘球",
+   "to": "绝缘球",
+   "category": "物品"
+  },
+  {
+   "from": "网兜球",
+   "to": "网兜球",
+   "category": "物品"
+  },
+  {
+   "from": "苞米仔",
+   "to": "苞米仔",
+   "category": "角色"
+  },
+  {
+   "from": "草卢",
+   "to": "草鹿",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "草庐",
+   "to": "草鹿",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "草路",
+   "to": "草鹿",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "草鹿",
+   "to": "草鹿",
+   "category": "游戏术语"
+  },
+  {
+   "from": "落陨星兔",
+   "to": "落陨星兔",
+   "category": "角色"
+  },
+  {
+   "from": "藤绞",
+   "to": "藤绞",
+   "category": "游戏术语"
+  },
+  {
+   "from": "藤角",
+   "to": "藤绞",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "诅咒狼灵",
+   "to": "诅咒狼灵",
+   "category": "角色"
+  },
+  {
+   "from": "赛季奇遇",
+   "to": "赛季奇遇",
+   "category": "活动"
+  },
+  {
+   "from": "落地",
+   "to": "跺地",
+   "category": "技能",
+   "verified_audio": true
+  },
+  {
+   "from": "跺地",
+   "to": "跺地",
+   "category": "技能"
+  },
+  {
+   "from": "底墨",
+   "to": "迪莫",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "敌毛",
+   "to": "迪莫",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "迪毛",
+   "to": "迪莫",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "迪莫",
+   "to": "迪莫",
+   "category": "游戏术语"
+  },
+  {
+   "from": "迷雾之森",
+   "to": "迷雾之森",
+   "category": "地点"
+  },
+  {
+   "from": "速冻",
+   "to": "速冻",
+   "category": "游戏术语"
+  },
+  {
+   "from": "量风碗",
+   "to": "量风碗",
+   "category": "角色"
+  },
+  {
+   "from": "金水河谷",
+   "to": "金水河谷",
+   "category": "地点"
+  },
+  {
+   "from": "正夜巡林",
+   "to": "针叶巡林",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "正夜巡灵",
+   "to": "针叶巡林",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "真夜巡灵",
+   "to": "针叶巡林",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "针叶寻灵",
+   "to": "针叶巡林",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "针叶巡林",
+   "to": "针叶巡林",
+   "category": "游戏术语"
+  },
+  {
+   "from": "针叶巡灵",
+   "to": "针叶巡林",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "铅字幻梦",
+   "to": "铅字幻梦",
+   "category": "活动"
+  },
+  {
+   "from": "银月狼王",
+   "to": "银月狼王",
+   "category": "角色"
+  },
+  {
+   "from": "锁芯",
+   "to": "锁芯",
+   "category": "游戏术语"
+  },
+  {
+   "from": "闪人",
+   "to": "闪燃",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "闪燃",
+   "to": "闪燃",
+   "category": "游戏术语"
+  },
+  {
+   "from": "闪耀周末",
+   "to": "闪耀周末",
+   "category": "活动"
+  },
+  {
+   "from": "闪耀大赛",
+   "to": "闪耀大赛",
+   "category": "活动"
+  },
+  {
+   "from": "陨星",
+   "to": "陨星",
+   "category": "其他"
+  },
+  {
+   "from": "隐形",
+   "to": "陨星",
+   "category": "其他"
+  },
+  {
+   "from": "雨天队",
+   "to": "雨天队",
+   "category": "玩家用语"
+  },
+  {
+   "from": "雷暴队",
+   "to": "雷暴队",
+   "category": "玩家用语"
+  },
+  {
+   "from": "卤煮",
+   "to": "颅主",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "炉主",
+   "to": "颅主",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "颅主",
+   "to": "颅主",
+   "category": "游戏术语"
+  },
+  {
+   "from": "领地试炼",
+   "to": "领地试炼",
+   "category": "活动"
+  },
+  {
+   "from": "领地试练",
+   "to": "领地试炼",
+   "category": "活动"
+  },
+  {
+   "from": "风眠省",
+   "to": "风眠省",
+   "category": "地点"
+  },
+  {
+   "from": "封印",
+   "to": "风隐",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "风影",
+   "to": "风隐",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "风隐",
+   "to": "风隐",
+   "category": "游戏术语"
+  },
+  {
+   "from": "狒狒药",
+   "to": "飞飞钥",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "菲菲药",
+   "to": "飞飞钥",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "菲菲要",
+   "to": "飞飞钥",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "飞飞曜",
+   "to": "飞飞钥",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "飞飞药",
+   "to": "飞飞钥",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "飞飞要",
+   "to": "飞飞钥",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "飞飞钥",
+   "to": "飞飞钥",
+   "category": "游戏术语"
+  },
+  {
+   "from": "食尘短绒",
+   "to": "食尘短绒",
+   "category": "游戏术语"
+  },
+  {
+   "from": "十蚁兽",
+   "to": "食蚁兽",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "石乙兽",
+   "to": "食蚁兽",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "食蚁兽",
+   "to": "食蚁兽",
+   "category": "游戏术语"
+  },
+  {
+   "from": "首领化",
+   "to": "首领化",
+   "category": "游戏术语"
+  },
+  {
+   "from": "码头",
+   "to": "马头",
+   "category": "游戏术语",
+   "verified_audio": true
+  },
+  {
+   "from": "马头",
+   "to": "马头",
+   "category": "游戏术语"
+  },
+  {
+   "from": "骨龙",
+   "to": "骨龙",
+   "category": "其他"
+  },
+  {
+   "from": "高温回火",
+   "to": "高温回火",
+   "category": "游戏术语"
+  },
+  {
+   "from": "高级咕噜球",
+   "to": "高级咕噜球",
+   "category": "物品"
+  },
+  {
+   "from": "黑手浣熊",
+   "to": "黑手浣熊",
+   "category": "角色"
+  }
+ ]
+}

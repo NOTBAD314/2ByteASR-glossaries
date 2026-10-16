@@ -1,0 +1,823 @@
+{
+ "schema": 1,
+ "id": "valorant",
+ "game": "瓦罗兰特",
+ "title": "瓦罗兰特（国服＋台服名称）",
+ "version": 1,
+ "authors": [],
+ "license": "CC0-1.0",
+ "note": "特工、武器、地图、大招；国服与台服两套名称都在。",
+ "updated": "2026-10-17",
+ "mappings": [
+  {
+   "from": "BerLIN",
+   "to": "BerLIN",
+   "category": "选手 ID"
+  },
+  {
+   "from": "CHICHOO",
+   "to": "CHICHOO",
+   "category": "选手 ID"
+  },
+  {
+   "from": "球球",
+   "to": "CHICHOO",
+   "category": "选手 ID"
+  },
+  {
+   "from": "ECO局",
+   "to": "ECO局",
+   "category": "玩家用语"
+  },
+  {
+   "from": "EDG",
+   "to": "EDG",
+   "category": "阵营"
+  },
+  {
+   "from": "K/O",
+   "to": "K/O",
+   "category": "角色"
+  },
+  {
+   "from": "KAY/O",
+   "to": "KAY/O",
+   "category": "角色"
+  },
+  {
+   "from": "S0pp",
+   "to": "S0pp",
+   "category": "选手 ID"
+  },
+  {
+   "from": "Stew",
+   "to": "Stew",
+   "category": "选手 ID"
+  },
+  {
+   "from": "UdoTan",
+   "to": "UdoTan",
+   "category": "选手 ID"
+  },
+  {
+   "from": "Zhe",
+   "to": "Zhe",
+   "category": "选手 ID"
+  },
+  {
+   "from": "奥特曼",
+   "to": "autumn",
+   "category": "选手 ID"
+  },
+  {
+   "from": "nobody",
+   "to": "nobody",
+   "category": "选手 ID"
+  },
+  {
+   "from": "不死鸟",
+   "to": "不死鸟",
+   "category": "角色"
+  },
+  {
+   "from": "亚海悬城",
+   "to": "亚海悬城",
+   "category": "地点"
+  },
+  {
+   "from": "亞星卓",
+   "to": "亞星卓",
+   "category": "角色"
+  },
+  {
+   "from": "先锋",
+   "to": "先锋",
+   "category": "机制"
+  },
+  {
+   "from": "全面封锁",
+   "to": "全面封锁",
+   "category": "技能"
+  },
+  {
+   "from": "冥驹",
+   "to": "冥驹",
+   "category": "装备"
+  },
+  {
+   "from": "间谍",
+   "to": "冥驹",
+   "category": "装备"
+  },
+  {
+   "from": "决斗",
+   "to": "决斗",
+   "category": "机制"
+  },
+  {
+   "from": "决斗者",
+   "to": "决斗",
+   "category": "机制"
+  },
+  {
+   "from": "判官",
+   "to": "判官",
+   "category": "装备"
+  },
+  {
+   "from": "制式手槍",
+   "to": "制式手槍",
+   "category": "物品"
+  },
+  {
+   "from": "刺針",
+   "to": "刺針",
+   "category": "物品"
+  },
+  {
+   "from": "剃刀藤蔓",
+   "to": "剃刀藤蔓",
+   "category": "技能"
+  },
+  {
+   "from": "叛奇",
+   "to": "叛奇",
+   "category": "角色"
+  },
+  {
+   "from": "哨卫",
+   "to": "哨卫",
+   "category": "机制"
+  },
+  {
+   "from": "壹决",
+   "to": "壹决",
+   "category": "角色"
+  },
+  {
+   "from": "叶林",
+   "to": "夜临",
+   "category": "技能"
+  },
+  {
+   "from": "夜临",
+   "to": "夜临",
+   "category": "技能"
+  },
+  {
+   "from": "夜戮",
+   "to": "夜戮",
+   "category": "角色"
+  },
+  {
+   "from": "夜露",
+   "to": "夜露",
+   "category": "角色"
+  },
+  {
+   "from": "约鲁",
+   "to": "夜露",
+   "category": "角色"
+  },
+  {
+   "from": "天基光束",
+   "to": "天基光束",
+   "category": "技能"
+  },
+  {
+   "from": "天枢云阙",
+   "to": "天枢云阙",
+   "category": "地点"
+  },
+  {
+   "from": "奇乐",
+   "to": "奇乐",
+   "category": "角色"
+  },
+  {
+   "from": "奥丁",
+   "to": "奥丁",
+   "category": "装备"
+  },
+  {
+   "from": "奧丁",
+   "to": "奧丁",
+   "category": "物品"
+  },
+  {
+   "from": "女皇旨令",
+   "to": "女皇旨令",
+   "category": "技能"
+  },
+  {
+   "from": "妮虹",
+   "to": "妮虹",
+   "category": "角色"
+  },
+  {
+   "from": "婕提",
+   "to": "婕提",
+   "category": "角色"
+  },
+  {
+   "from": "孤高火力",
+   "to": "孤高火力",
+   "category": "技能"
+  },
+  {
+   "from": "宇宙分裂",
+   "to": "宇宙分裂",
+   "category": "技能"
+  },
+  {
+   "from": "守望者",
+   "to": "守望者",
+   "category": "装备"
+  },
+  {
+   "from": "尚勃勒",
+   "to": "尚勃勒",
+   "category": "角色"
+  },
+  {
+   "from": "尚博勒",
+   "to": "尚勃勒",
+   "category": "角色"
+  },
+  {
+   "from": "钱博尔",
+   "to": "尚勃勒",
+   "category": "角色"
+  },
+  {
+   "from": "布史東",
+   "to": "布史東",
+   "category": "角色"
+  },
+  {
+   "from": "幻影",
+   "to": "幻影",
+   "category": "装备"
+  },
+  {
+   "from": "幻象",
+   "to": "幻影",
+   "category": "装备"
+  },
+  {
+   "from": "幻棱",
+   "to": "幻棱",
+   "category": "角色"
+  },
+  {
+   "from": "幽影",
+   "to": "幽影",
+   "category": "角色"
+  },
+  {
+   "from": "欧门",
+   "to": "幽影",
+   "category": "角色"
+  },
+  {
+   "from": "幽邃地窟",
+   "to": "幽邃地窟",
+   "category": "地点"
+  },
+  {
+   "from": "微风岛屿",
+   "to": "微风岛屿",
+   "category": "地点"
+  },
+  {
+   "from": "悍狼",
+   "to": "悍狼",
+   "category": "装备"
+  },
+  {
+   "from": "惡靈",
+   "to": "惡靈",
+   "category": "物品"
+  },
+  {
+   "from": "愷宙",
+   "to": "愷宙",
+   "category": "角色"
+  },
+  {
+   "from": "戍卫",
+   "to": "戍卫",
+   "category": "装备"
+  },
+  {
+   "from": "战神",
+   "to": "战神",
+   "category": "装备"
+  },
+  {
+   "from": "戰神",
+   "to": "戰神",
+   "category": "物品"
+  },
+  {
+   "from": "戰術小刀",
+   "to": "戰術小刀",
+   "category": "物品"
+  },
+  {
+   "from": "戴侯",
+   "to": "戴侯",
+   "category": "角色"
+  },
+  {
+   "from": "捍衛者",
+   "to": "捍衛者",
+   "category": "物品"
+  },
+  {
+   "from": "捷提",
+   "to": "捷风",
+   "category": "角色"
+  },
+  {
+   "from": "捷风",
+   "to": "捷风",
+   "category": "角色"
+  },
+  {
+   "from": "控场",
+   "to": "控场",
+   "category": "机制"
+  },
+  {
+   "from": "控场者",
+   "to": "控场",
+   "category": "机制"
+  },
+  {
+   "from": "斯凯",
+   "to": "斯凯",
+   "category": "角色"
+  },
+  {
+   "from": "无效命令",
+   "to": "无效命令",
+   "category": "技能"
+  },
+  {
+   "from": "日落之城",
+   "to": "日落之城",
+   "category": "地点"
+  },
+  {
+   "from": "星礈",
+   "to": "星礈",
+   "category": "角色"
+  },
+  {
+   "from": "阿斯特拉",
+   "to": "星礈",
+   "category": "角色"
+  },
+  {
+   "from": "晚安焰火",
+   "to": "晚安焰火",
+   "category": "技能"
+  },
+  {
+   "from": "克洛芙",
+   "to": "暮蝶",
+   "category": "角色"
+  },
+  {
+   "from": "暮蝶",
+   "to": "暮蝶",
+   "category": "角色"
+  },
+  {
+   "from": "标配",
+   "to": "标配",
+   "category": "装备"
+  },
+  {
+   "from": "森寒冬港",
+   "to": "森寒冬港",
+   "category": "地点"
+  },
+  {
+   "from": "歐門",
+   "to": "歐門",
+   "category": "角色"
+  },
+  {
+   "from": "正义",
+   "to": "正义",
+   "category": "装备"
+  },
+  {
+   "from": "哈泊",
+   "to": "海神",
+   "category": "角色"
+  },
+  {
+   "from": "海神",
+   "to": "海神",
+   "category": "角色"
+  },
+  {
+   "from": "深海明珠",
+   "to": "深海明珠",
+   "category": "地点"
+  },
+  {
+   "from": "深窟幽境",
+   "to": "深窟幽境",
+   "category": "地点"
+  },
+  {
+   "from": "源工重镇",
+   "to": "源工重镇",
+   "category": "地点"
+  },
+  {
+   "from": "火男",
+   "to": "火男",
+   "category": "玩家用语"
+  },
+  {
+   "from": "布史东",
+   "to": "炼狱",
+   "category": "角色"
+  },
+  {
+   "from": "炼狱",
+   "to": "炼狱",
+   "category": "角色"
+  },
+  {
+   "from": "烟位",
+   "to": "烟位",
+   "category": "玩家用语"
+  },
+  {
+   "from": "爆能器",
+   "to": "爆能器",
+   "category": "机制"
+  },
+  {
+   "from": "狂弒",
+   "to": "狂弒",
+   "category": "物品"
+  },
+  {
+   "from": "暴徒",
+   "to": "狂徒",
+   "category": "装备"
+  },
+  {
+   "from": "狂徒",
+   "to": "狂徒",
+   "category": "装备"
+  },
+  {
+   "from": "狂怒",
+   "to": "狂怒",
+   "category": "装备"
+  },
+  {
+   "from": "狂猎之怒",
+   "to": "狂猎之怒",
+   "category": "技能"
+  },
+  {
+   "from": "猎枭",
+   "to": "猎枭",
+   "category": "角色"
+  },
+  {
+   "from": "索瓦",
+   "to": "猎枭",
+   "category": "角色"
+  },
+  {
+   "from": "獠犬",
+   "to": "獠犬",
+   "category": "装备"
+  },
+  {
+   "from": "御城",
+   "to": "玉城",
+   "category": "技能"
+  },
+  {
+   "from": "玉城",
+   "to": "玉城",
+   "category": "技能"
+  },
+  {
+   "from": "珂樂芙",
+   "to": "珂樂芙",
+   "category": "角色"
+  },
+  {
+   "from": "瑟符",
+   "to": "瑟符",
+   "category": "角色"
+  },
+  {
+   "from": "盐海矿镇",
+   "to": "盐海矿镇",
+   "category": "地点"
+  },
+  {
+   "from": "盖可",
+   "to": "盖可",
+   "category": "角色"
+  },
+  {
+   "from": "盜賊",
+   "to": "盜賊",
+   "category": "物品"
+  },
+  {
+   "from": "短炮",
+   "to": "短炮",
+   "category": "装备"
+  },
+  {
+   "from": "短管",
+   "to": "短管",
+   "category": "物品"
+  },
+  {
+   "from": "神射",
+   "to": "神射",
+   "category": "物品"
+  },
+  {
+   "from": "神鬼不觉",
+   "to": "神鬼不觉",
+   "category": "技能"
+  },
+  {
+   "from": "禁灭",
+   "to": "禁灭",
+   "category": "角色"
+  },
+  {
+   "from": "离魂",
+   "to": "离魂",
+   "category": "技能"
+  },
+  {
+   "from": "米克什",
+   "to": "米克什",
+   "category": "角色"
+  },
+  {
+   "from": "絲凱",
+   "to": "絲凱",
+   "category": "角色"
+  },
+  {
+   "from": "維托",
+   "to": "維托",
+   "category": "角色"
+  },
+  {
+   "from": "維蕾",
+   "to": "維蕾",
+   "category": "角色"
+  },
+  {
+   "from": "绝对屏障",
+   "to": "绝对屏障",
+   "category": "技能"
+  },
+  {
+   "from": "维斯",
+   "to": "维斯",
+   "category": "角色"
+  },
+  {
+   "from": "聖祈",
+   "to": "聖祈",
+   "category": "角色"
+  },
+  {
+   "from": "芮娜",
+   "to": "芮娜",
+   "category": "角色"
+  },
+  {
+   "from": "蕾娜",
+   "to": "芮娜",
+   "category": "角色"
+  },
+  {
+   "from": "芮茲",
+   "to": "芮茲",
+   "category": "角色"
+  },
+  {
+   "from": "莲华古城",
+   "to": "莲华古城",
+   "category": "地点"
+  },
+  {
+   "from": "莽侠",
+   "to": "莽侠",
+   "category": "装备"
+  },
+  {
+   "from": "菲尼克斯",
+   "to": "菲尼克斯",
+   "category": "角色"
+  },
+  {
+   "from": "蒂羅",
+   "to": "蒂羅",
+   "category": "角色"
+  },
+  {
+   "from": "蓋克",
+   "to": "蓋克",
+   "category": "角色"
+  },
+  {
+   "from": "薇絲",
+   "to": "薇絲",
+   "category": "角色"
+  },
+  {
+   "from": "薇蝮",
+   "to": "薇蝮",
+   "category": "角色"
+  },
+  {
+   "from": "蘇法",
+   "to": "蘇法",
+   "category": "角色"
+  },
+  {
+   "from": "虹吸",
+   "to": "虹吸",
+   "category": "技能"
+  },
+  {
+   "from": "蜂刺",
+   "to": "蜂刺",
+   "category": "装备"
+  },
+  {
+   "from": "蝰腹",
+   "to": "蝰腹",
+   "category": "技能"
+  },
+  {
+   "from": "蝰蛇",
+   "to": "蝰蛇",
+   "category": "角色"
+  },
+  {
+   "from": "裂变峡谷",
+   "to": "裂变峡谷",
+   "category": "地点"
+  },
+  {
+   "from": "警長",
+   "to": "警長",
+   "category": "物品"
+  },
+  {
+   "from": "圣祈",
+   "to": "贤者",
+   "category": "角色"
+  },
+  {
+   "from": "贤者",
+   "to": "贤者",
+   "category": "角色"
+  },
+  {
+   "from": "迷核",
+   "to": "迷核",
+   "category": "角色"
+  },
+  {
+   "from": "追猎",
+   "to": "追猎",
+   "category": "装备"
+  },
+  {
+   "from": "逃犯",
+   "to": "逃犯",
+   "category": "物品"
+  },
+  {
+   "from": "重砲",
+   "to": "重砲",
+   "category": "物品"
+  },
+  {
+   "from": "錢博爾",
+   "to": "錢博爾",
+   "category": "角色"
+  },
+  {
+   "from": "钛狐",
+   "to": "钛狐",
+   "category": "角色"
+  },
+  {
+   "from": "钢锁",
+   "to": "钢锁",
+   "category": "角色"
+  },
+  {
+   "from": "布雷奇",
+   "to": "铁臂",
+   "category": "角色"
+  },
+  {
+   "from": "铁臂",
+   "to": "铁臂",
+   "category": "角色"
+  },
+  {
+   "from": "間諜",
+   "to": "間諜",
+   "category": "物品"
+  },
+  {
+   "from": "隐世修所",
+   "to": "隐世修所",
+   "category": "地点"
+  },
+  {
+   "from": "雄鹿",
+   "to": "雄鹿",
+   "category": "装备"
+  },
+  {
+   "from": "離索",
+   "to": "離索",
+   "category": "角色"
+  },
+  {
+   "from": "雷兹",
+   "to": "雷兹",
+   "category": "角色"
+  },
+  {
+   "from": "雷击箭",
+   "to": "雷击箭",
+   "category": "技能"
+  },
+  {
+   "from": "霓虹",
+   "to": "霓虹",
+   "category": "角色"
+  },
+  {
+   "from": "霓虹町",
+   "to": "霓虹町",
+   "category": "地点"
+  },
+  {
+   "from": "飓刃",
+   "to": "飓刃",
+   "category": "技能"
+  },
+  {
+   "from": "飞将",
+   "to": "飞将",
+   "category": "装备"
+  },
+  {
+   "from": "骇灵",
+   "to": "骇灵",
+   "category": "装备"
+  },
+  {
+   "from": "鬥牛犬",
+   "to": "鬥牛犬",
+   "category": "物品"
+  },
+  {
+   "from": "鬼魅",
+   "to": "鬼魅",
+   "category": "物品"
+  },
+  {
+   "from": "菲德",
+   "to": "黑梦",
+   "category": "角色"
+  },
+  {
+   "from": "黑梦",
+   "to": "黑梦",
+   "category": "角色"
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "schema": 1,
+ "id": "arknights-endfield",
+ "game": "明日方舟终末地",
+ "title": "明日方舟：终末地",
+ "version": 1,
+ "authors": [],
+ "license": "CC0-1.0",
+ "note": "干员、首领、四号谷地与武陵地区、集成工业术语；含 1.6。",
+ "updated": "2026-10-17",
+ "mappings": [
+  {
+   "from": "三位一体",
+   "to": "三位一体",
+   "category": "Boss"
+  },
+  {
+   "from": "中继器",
+   "to": "中继器",
+   "category": "其他"
+  },
+  {
+   "from": "伊冯",
+   "to": "伊冯",
+   "category": "角色"
+  },
+  {
+   "from": "余烬",
+   "to": "余烬",
+   "category": "角色"
+  },
+  {
+   "from": "佩丽卡",
+   "to": "佩丽卡",
+   "category": "角色"
+  },
+  {
+   "from": "佩里卡",
+   "to": "佩丽卡",
+   "category": "角色"
+  },
+  {
+   "from": "供电桩",
+   "to": "供电桩",
+   "category": "其他"
+  },
+  {
+   "from": "供能高地",
+   "to": "供能高地",
+   "category": "地点"
+  },
+  {
+   "from": "便携源石矿机",
+   "to": "便携源石矿机",
+   "category": "其他"
+  },
+  {
+   "from": "分流器",
+   "to": "分流器",
+   "category": "其他"
+  },
+  {
+   "from": "别礼",
+   "to": "别礼",
+   "category": "角色"
+  },
+  {
+   "from": "制造舱",
+   "to": "制造舱",
+   "category": "地点"
+  },
+  {
+   "from": "协议核心",
+   "to": "协议核心",
+   "category": "物品"
+  },
+  {
+   "from": "协议空间",
+   "to": "协议空间",
+   "category": "地点"
+  },
+  {
+   "from": "单手剑",
+   "to": "单手剑",
+   "category": "其他"
+  },
+  {
+   "from": "卡契尔",
+   "to": "卡契尔",
+   "category": "角色"
+  },
+  {
+   "from": "卡缪",
+   "to": "卡缪",
+   "category": "角色"
+  },
+  {
+   "from": "危机合约",
+   "to": "危机合约",
+   "category": "活动"
+  },
+  {
+   "from": "原生钳兽",
+   "to": "原生钳兽",
+   "category": "Boss"
+  },
+  {
+   "from": "双手剑",
+   "to": "双手剑",
+   "category": "其他"
+  },
+  {
+   "from": "反应池",
+   "to": "反应池",
+   "category": "其他"
+  },
+  {
+   "from": "噗切娜",
+   "to": "噗切娜",
+   "category": "角色"
+  },
+  {
+   "from": "四号谷地",
+   "to": "四号谷地",
+   "category": "地点"
+  },
+  {
+   "from": "埃特拉",
+   "to": "埃特拉",
+   "category": "角色"
+  },
+  {
+   "from": "培养舱",
+   "to": "培养舱",
+   "category": "地点"
+  },
+  {
+   "from": "基础寻访凭证",
+   "to": "基础寻访凭证",
+   "category": "货币"
+  },
+  {
+   "from": "塑形机",
+   "to": "塑形机",
+   "category": "其他"
+  },
+  {
+   "from": "塔卫二",
+   "to": "塔卫二",
+   "category": "地点"
+  },
+  {
+   "from": "大潘",
+   "to": "大潘",
+   "category": "角色"
+  },
+  {
+   "from": "天有洪炉",
+   "to": "天有洪炉",
+   "category": "其他"
+  },
+  {
+   "from": "失衡",
+   "to": "失衡",
+   "category": "机制"
+  },
+  {
+   "from": "女管",
+   "to": "女管",
+   "category": "玩家用语"
+  },
+  {
+   "from": "安塔尔",
+   "to": "安塔尔",
+   "category": "角色"
+  },
+  {
+   "from": "宏山科学院",
+   "to": "宏山科学院",
+   "category": "阵营"
+  },
+  {
+   "from": "宏科院",
+   "to": "宏科院",
+   "category": "阵营"
+  },
+  {
+   "from": "密境行者",
+   "to": "密境行者",
+   "category": "活动"
+  },
+  {
+   "from": "封装机",
+   "to": "封装机",
+   "category": "其他"
+  },
+  {
+   "from": "岁十三",
+   "to": "岁十三",
+   "category": "玩家用语"
+  },
+  {
+   "from": "嵌晶玉",
+   "to": "嵌晶玉",
+   "category": "货币"
+  },
+  {
+   "from": "巨山犼兽",
+   "to": "巨山犼兽",
+   "category": "Boss"
+  },
+  {
+   "from": "帝江号",
+   "to": "帝江号",
+   "category": "地点"
+  },
+  {
+   "from": "干员",
+   "to": "干员",
+   "category": "其他"
+  },
+  {
+   "from": "庄方宜",
+   "to": "庄方宜",
+   "category": "角色"
+  },
+  {
+   "from": "应龙",
+   "to": "应龙",
+   "category": "其他"
+  },
+  {
+   "from": "应龙关",
+   "to": "应龙关",
+   "category": "地点"
+  },
+  {
+   "from": "弧光",
+   "to": "弧光",
+   "category": "角色"
+  },
+  {
+   "from": "弥弗",
+   "to": "弭弗",
+   "category": "角色"
+  },
+  {
+   "from": "弭弗",
+   "to": "弭弗",
+   "category": "角色"
+  },
+  {
+   "from": "影拓丰碑",
+   "to": "影拓丰碑",
+   "category": "活动"
+  },
+  {
+   "from": "总控中枢",
+   "to": "总控中枢",
+   "category": "地点"
+  },
+  {
+   "from": "息壤",
+   "to": "息壤",
+   "category": "机制"
+  },
+  {
+   "from": "战技",
+   "to": "战技",
+   "category": "机制"
+  },
+  {
+   "from": "手铳",
+   "to": "手铳",
+   "category": "其他"
+  },
+  {
+   "from": "技力",
+   "to": "技力",
+   "category": "机制"
+  },
+  {
+   "from": "折金票",
+   "to": "折金票",
+   "category": "货币"
+  },
+  {
+   "from": "提弗洛斯",
+   "to": "提弗洛斯",
+   "category": "角色"
+  },
+  {
+   "from": "蒂弗洛斯",
+   "to": "提弗洛斯",
+   "category": "角色"
+  },
+  {
+   "from": "文明环带",
+   "to": "文明环带",
+   "category": "地点"
+  },
+  {
+   "from": "斧甲兽",
+   "to": "斧甲兽",
+   "category": "Boss"
+  },
+  {
+   "from": "施术单元",
+   "to": "施术单元",
+   "category": "其他"
+  },
+  {
+   "from": "明河",
+   "to": "明河",
+   "category": "角色"
+  },
+  {
+   "from": "昼雪",
+   "to": "昼雪",
+   "category": "角色"
+  },
+  {
+   "from": "景玉谷",
+   "to": "景玉谷",
+   "category": "地点"
+  },
+  {
+   "from": "晶体外壳",
+   "to": "晶体外壳",
+   "category": "其他"
+  },
+  {
+   "from": "智识",
+   "to": "智识",
+   "category": "机制"
+  },
+  {
+   "from": "术师",
+   "to": "术师",
+   "category": "机制"
+  },
+  {
+   "from": "枢纽区",
+   "to": "枢纽区",
+   "category": "地点"
+  },
+  {
+   "from": "梨诺",
+   "to": "梨诺",
+   "category": "角色"
+  },
+  {
+   "from": "武库配额",
+   "to": "武库配额",
+   "category": "货币"
+  },
+  {
+   "from": "武陵",
+   "to": "武陵",
+   "category": "地点"
+  },
+  {
+   "from": "武陵城",
+   "to": "武陵城",
+   "category": "地点"
+  },
+  {
+   "from": "武陵调度券",
+   "to": "武陵调度券",
+   "category": "货币"
+  },
+  {
+   "from": "汇流器",
+   "to": "汇流器",
+   "category": "其他"
+  },
+  {
+   "from": "汤汤",
+   "to": "汤汤",
+   "category": "角色"
+  },
+  {
+   "from": "沧贼",
+   "to": "沧贼",
+   "category": "阵营"
+  },
+  {
+   "from": "法术异常",
+   "to": "法术异常",
+   "category": "机制"
+  },
+  {
+   "from": "法术爆发",
+   "to": "法术爆发",
+   "category": "机制"
+  },
+  {
+   "from": "法术附着",
+   "to": "法术附着",
+   "category": "机制"
+  },
+  {
+   "from": "泰拉",
+   "to": "泰拉",
+   "category": "地点"
+  },
+  {
+   "from": "洁尔佩塔",
+   "to": "洁尔佩塔",
+   "category": "角色"
+  },
+  {
+   "from": "洛茜",
+   "to": "洛茜",
+   "category": "角色"
+  },
+  {
+   "from": "洛西",
+   "to": "洛茜",
+   "category": "角色"
+  },
+  {
+   "from": "液化息壤",
+   "to": "液化息壤",
+   "category": "其他"
+  },
+  {
+   "from": "清波寨",
+   "to": "清波寨",
+   "category": "地点"
+  },
+  {
+   "from": "源石",
+   "to": "源石",
+   "category": "物品"
+  },
+  {
+   "from": "源石技艺",
+   "to": "源石技艺",
+   "category": "机制"
+  },
+  {
+   "from": "源石研究园",
+   "to": "源石研究园",
+   "category": "地点"
+  },
+  {
+   "from": "源矿",
+   "to": "源矿",
+   "category": "物品"
+  },
+  {
+   "from": "滑索架",
+   "to": "滑索架",
+   "category": "其他"
+  },
+  {
+   "from": "潜地虬兽",
+   "to": "潜地虬兽",
+   "category": "Boss"
+  },
+  {
+   "from": "潮行天使",
+   "to": "潮行天使",
+   "category": "Boss"
+  },
+  {
+   "from": "灌装机",
+   "to": "灌装机",
+   "category": "其他"
+  },
+  {
+   "from": "热能池",
+   "to": "热能池",
+   "category": "其他"
+  },
+  {
+   "from": "物流桥",
+   "to": "物流桥",
+   "category": "其他"
+  },
+  {
+   "from": "物理异常",
+   "to": "物理异常",
+   "category": "机制"
+  },
+  {
+   "from": "特许寻访",
+   "to": "特许寻访",
+   "category": "机制"
+  },
+  {
+   "from": "特许寻访凭证",
+   "to": "特许寻访凭证",
+   "category": "货币"
+  },
+  {
+   "from": "狼卫",
+   "to": "狼卫",
+   "category": "角色"
+  },
+  {
+   "from": "环塔商会",
+   "to": "环塔商会",
+   "category": "阵营"
+  },
+  {
+   "from": "球刺兽",
+   "to": "球刺兽",
+   "category": "Boss"
+  },
+  {
+   "from": "电驱矿机",
+   "to": "电驱矿机",
+   "category": "其他"
+  },
+  {
+   "from": "男管",
+   "to": "男管",
+   "category": "玩家用语"
+  },
+  {
+   "from": "白垩界卫",
+   "to": "白垩界卫",
+   "category": "Boss"
+  },
+  {
+   "from": "盾哥",
+   "to": "盾哥",
+   "category": "玩家用语"
+  },
+  {
+   "from": "矿脉源区",
+   "to": "矿脉源区",
+   "category": "地点"
+  },
+  {
+   "from": "碎甲",
+   "to": "碎甲",
+   "category": "机制"
+  },
+  {
+   "from": "碾骨",
+   "to": "碾骨",
+   "category": "阵营"
+  },
+  {
+   "from": "碾骨之拳",
+   "to": "碾骨之拳",
+   "category": "Boss"
+  },
+  {
+   "from": "碾骨先锋",
+   "to": "碾骨先锋",
+   "category": "Boss"
+  },
+  {
+   "from": "碾骨射手",
+   "to": "碾骨射手",
+   "category": "Boss"
+  },
+  {
+   "from": "碾骨清道夫",
+   "to": "碾骨清道夫",
+   "category": "Boss"
+  },
+  {
+   "from": "碾骨焰术师",
+   "to": "碾骨焰术师",
+   "category": "Boss"
+  },
+  {
+   "from": "碾骨破城者",
+   "to": "碾骨破城者",
+   "category": "Boss"
+  },
+  {
+   "from": "碾骨行刑人",
+   "to": "碾骨行刑人",
+   "category": "Boss"
+  },
+  {
+   "from": "祀",
+   "to": "祀",
+   "category": "角色"
+  },
+  {
+   "from": "秋栗",
+   "to": "秋栗",
+   "category": "角色"
+  },
+  {
+   "from": "管理员",
+   "to": "管理员",
+   "category": "角色"
+  },
+  {
+   "from": "精炼炉",
+   "to": "精炼炉",
+   "category": "其他"
+  },
+  {
+   "from": "紫晶纤维",
+   "to": "紫晶纤维",
+   "category": "其他"
+  },
+  {
+   "from": "终末地工业",
+   "to": "终末地工业",
+   "category": "阵营"
+  },
+  {
+   "from": "终结技",
+   "to": "终结技",
+   "category": "机制"
+  },
+  {
+   "from": "罗丹",
+   "to": "罗丹",
+   "category": "Boss"
+  },
+  {
+   "from": "罗德岛",
+   "to": "罗德岛",
+   "category": "阵营"
+  },
+  {
+   "from": "聂菲斯",
+   "to": "聂菲斯",
+   "category": "Boss"
+  },
+  {
+   "from": "联盟工团",
+   "to": "联盟工团",
+   "category": "阵营"
+  },
+  {
+   "from": "肖像天使",
+   "to": "肖像天使",
+   "category": "Boss"
+  },
+  {
+   "from": "艾尔黛拉",
+   "to": "艾尔黛拉",
+   "category": "角色"
+  },
+  {
+   "from": "艾维文娜",
+   "to": "艾维文娜",
+   "category": "角色"
+  },
+  {
+   "from": "莫留财",
+   "to": "莫留财",
+   "category": "Boss"
+  },
+  {
+   "from": "莱万汀",
+   "to": "莱万汀",
+   "category": "角色"
+  },
+  {
+   "from": "萤石",
+   "to": "萤石",
+   "category": "角色"
+  },
+  {
+   "from": "蓝铁块",
+   "to": "蓝铁块",
+   "category": "其他"
+  },
+  {
+   "from": "藏剑谷",
+   "to": "藏剑谷",
+   "category": "地点"
+  },
+  {
+   "from": "蚀影",
+   "to": "蚀影",
+   "category": "其他"
+  },
+  {
+   "from": "衍质源石",
+   "to": "衍质源石",
+   "category": "货币"
+  },
+  {
+   "from": "裂地者",
+   "to": "裂地者",
+   "category": "阵营"
+  },
+  {
+   "from": "装备原件机",
+   "to": "装备原件机",
+   "category": "其他"
+  },
+  {
+   "from": "诀",
+   "to": "诀",
+   "category": "角色"
+  },
+  {
+   "from": "谷地调度券",
+   "to": "谷地调度券",
+   "category": "货币"
+  },
+  {
+   "from": "谷地通道",
+   "to": "谷地通道",
+   "category": "地点"
+  },
+  {
+   "from": "赛希",
+   "to": "赛希",
+   "category": "角色"
+  },
+  {
+   "from": "超域",
+   "to": "超域",
+   "category": "地点"
+  },
+  {
+   "from": "跂步晶城",
+   "to": "跂步晶城",
+   "category": "Boss"
+  },
+  {
+   "from": "连携技",
+   "to": "连携技",
+   "category": "机制"
+  },
+  {
+   "from": "遂明",
+   "to": "遂明",
+   "category": "地点"
+  },
+  {
+   "from": "配件机",
+   "to": "配件机",
+   "category": "其他"
+  },
+  {
+   "from": "酸液源石虫",
+   "to": "酸液源石虫",
+   "category": "Boss"
+  },
+  {
+   "from": "采种机",
+   "to": "采种机",
+   "category": "其他"
+  },
+  {
+   "from": "铁誓军",
+   "to": "铁誓军",
+   "category": "阵营"
+  },
+  {
+   "from": "铳械塔",
+   "to": "铳械塔",
+   "category": "其他"
+  },
+  {
+   "from": "长柄武器",
+   "to": "长柄武器",
+   "category": "其他"
+  },
+  {
+   "from": "阿伯莉采石场",
+   "to": "阿伯莉采石场",
+   "category": "地点"
+  },
+  {
+   "from": "阿列什",
+   "to": "阿列什",
+   "category": "角色"
+  },
+  {
+   "from": "阿莱克琉斯",
+   "to": "阿莱克琉斯",
+   "category": "Boss"
+  },
+  {
+   "from": "阿达希尔",
+   "to": "阿达希尔",
+   "category": "角色"
+  },
+  {
+   "from": "陈千语",
+   "to": "陈千语",
+   "category": "角色"
+  },
+  {
+   "from": "集成工业",
+   "to": "集成工业",
+   "category": "机制"
+  },
+  {
+   "from": "雪松林",
+   "to": "雪松林",
+   "category": "地点"
+  },
+  {
+   "from": "首墩",
+   "to": "首墩",
+   "category": "地点"
+  },
+  {
+   "from": "骏卫",
+   "to": "骏卫",
+   "category": "角色"
+  },
+  {
+   "from": "鹈鹕",
+   "to": "鹈鹕",
+   "category": "玩家用语"
+  },
+  {
+   "from": "黎风",
+   "to": "黎风",
+   "category": "角色"
+  }
+ ]
+}

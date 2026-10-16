@@ -1,0 +1,463 @@
+{
+ "schema": 1,
+ "id": "neverness-to-everness",
+ "game": "异环",
+ "title": "异环",
+ "version": 1,
+ "authors": [],
+ "license": "CC0-1.0",
+ "note": "角色、海特洛市城区、势力、环合反应等玩法术语。",
+ "updated": "2026-10-17",
+ "mappings": [
+  {
+   "from": "三重钥匙",
+   "to": "三重钥匙",
+   "category": "货币"
+  },
+  {
+   "from": "上晴塔",
+   "to": "上晴塔",
+   "category": "地点"
+  },
+  {
+   "from": "九原",
+   "to": "九原",
+   "category": "角色"
+  },
+  {
+   "from": "伊南娜",
+   "to": "伊南娜",
+   "category": "角色"
+  },
+  {
+   "from": "伊波恩",
+   "to": "伊波恩",
+   "category": "阵营"
+  },
+  {
+   "from": "伊洛伊",
+   "to": "伊洛伊",
+   "category": "角色"
+  },
+  {
+   "from": "侵凌",
+   "to": "侵凌",
+   "category": "机制"
+  },
+  {
+   "from": "倾陷",
+   "to": "倾陷",
+   "category": "机制"
+  },
+  {
+   "from": "兔子洞",
+   "to": "兔子洞",
+   "category": "活动"
+  },
+  {
+   "from": "创生",
+   "to": "创生",
+   "category": "机制"
+  },
+  {
+   "from": "半角街",
+   "to": "半角街",
+   "category": "地点"
+  },
+  {
+   "from": "卡厄斯",
+   "to": "卡厄斯",
+   "category": "角色"
+  },
+  {
+   "from": "即瞬环合",
+   "to": "即瞬环合",
+   "category": "机制"
+  },
+  {
+   "from": "向阳岛",
+   "to": "向阳岛",
+   "category": "地点"
+  },
+  {
+   "from": "哈尼娅",
+   "to": "哈尼娅",
+   "category": "角色"
+  },
+  {
+   "from": "哈索尔",
+   "to": "哈索尔",
+   "category": "角色"
+  },
+  {
+   "from": "噗卡乐园",
+   "to": "噗卡乐园",
+   "category": "地点"
+  },
+  {
+   "from": "埃德嘉",
+   "to": "埃德嘉",
+   "category": "角色"
+  },
+  {
+   "from": "塔吉多",
+   "to": "塔吉多",
+   "category": "角色"
+  },
+  {
+   "from": "塞润尼缇",
+   "to": "塞润尼缇",
+   "category": "Boss"
+  },
+  {
+   "from": "墨菲克斯",
+   "to": "墨菲克斯",
+   "category": "Boss"
+  },
+  {
+   "from": "失谐",
+   "to": "失谐",
+   "category": "机制"
+  },
+  {
+   "from": "娜娜莉",
+   "to": "娜娜莉",
+   "category": "角色"
+  },
+  {
+   "from": "安魂曲",
+   "to": "安魂曲",
+   "category": "角色"
+  },
+  {
+   "from": "小吱",
+   "to": "小吱",
+   "category": "角色"
+  },
+  {
+   "from": "帝卡尔大桥",
+   "to": "帝卡尔大桥",
+   "category": "地点"
+  },
+  {
+   "from": "延滞",
+   "to": "延滞",
+   "category": "机制"
+  },
+  {
+   "from": "异能",
+   "to": "异能",
+   "category": "机制"
+  },
+  {
+   "from": "异能者",
+   "to": "异能者",
+   "category": "机制"
+  },
+  {
+   "from": "异能者零",
+   "to": "异能者零",
+   "category": "角色"
+  },
+  {
+   "from": "异象",
+   "to": "异象",
+   "category": "机制"
+  },
+  {
+   "from": "异象委托",
+   "to": "异象委托",
+   "category": "机制"
+  },
+  {
+   "from": "异象猎人",
+   "to": "异象猎人",
+   "category": "机制"
+  },
+  {
+   "from": "异象管理局",
+   "to": "异象管理局",
+   "category": "阵营"
+  },
+  {
+   "from": "弧盘",
+   "to": "弧盘",
+   "category": "物品"
+  },
+  {
+   "from": "捏造骰子",
+   "to": "捏造骰子",
+   "category": "货币"
+  },
+  {
+   "from": "援护技",
+   "to": "援护技",
+   "category": "技能"
+  },
+  {
+   "from": "新赫兰德区",
+   "to": "新赫兰德区",
+   "category": "地点"
+  },
+  {
+   "from": "方斯",
+   "to": "方斯",
+   "category": "货币"
+  },
+  {
+   "from": "无首铁驭",
+   "to": "无首铁驭",
+   "category": "Boss"
+  },
+  {
+   "from": "早雾",
+   "to": "早雾",
+   "category": "角色"
+  },
+  {
+   "from": "明音凛",
+   "to": "明音凛",
+   "category": "角色"
+  },
+  {
+   "from": "未闻浦",
+   "to": "未闻浦",
+   "category": "地点"
+  },
+  {
+   "from": "极限反击",
+   "to": "极限反击",
+   "category": "机制"
+  },
+  {
+   "from": "柯林斯家族",
+   "to": "柯林斯家族",
+   "category": "阵营"
+  },
+  {
+   "from": "桥间地",
+   "to": "桥间地",
+   "category": "地点"
+  },
+  {
+   "from": "歧骸",
+   "to": "歧骸",
+   "category": "机制"
+  },
+  {
+   "from": "残虹",
+   "to": "残虹",
+   "category": "角色"
+  },
+  {
+   "from": "水菱湖",
+   "to": "水菱湖",
+   "category": "地点"
+  },
+  {
+   "from": "沃伦大陆",
+   "to": "沃伦大陆",
+   "category": "地点"
+  },
+  {
+   "from": "法帝娅",
+   "to": "法帝娅",
+   "category": "角色"
+  },
+  {
+   "from": "泯除",
+   "to": "泯除",
+   "category": "机制"
+  },
+  {
+   "from": "浊燃",
+   "to": "浊燃",
+   "category": "机制"
+  },
+  {
+   "from": "浔",
+   "to": "浔",
+   "category": "角色"
+  },
+  {
+   "from": "海月",
+   "to": "海月",
+   "category": "角色"
+  },
+  {
+   "from": "海特洛市",
+   "to": "海特洛市",
+   "category": "地点"
+  },
+  {
+   "from": "浸染",
+   "to": "浸染",
+   "category": "机制"
+  },
+  {
+   "from": "灵可",
+   "to": "灵可",
+   "category": "角色"
+  },
+  {
+   "from": "猫头音",
+   "to": "猫头音",
+   "category": "阵营"
+  },
+  {
+   "from": "玛门",
+   "to": "玛门",
+   "category": "Boss"
+  },
+  {
+   "from": "环合",
+   "to": "环合",
+   "category": "机制"
+  },
+  {
+   "from": "环合反应",
+   "to": "环合反应",
+   "category": "机制"
+  },
+  {
+   "from": "环石",
+   "to": "环石",
+   "category": "货币"
+  },
+  {
+   "from": "甲硬币",
+   "to": "甲硬币",
+   "category": "货币"
+  },
+  {
+   "from": "白藏",
+   "to": "白藏",
+   "category": "角色"
+  },
+  {
+   "from": "盈蓄",
+   "to": "盈蓄",
+   "category": "机制"
+  },
+  {
+   "from": "真红",
+   "to": "真红",
+   "category": "角色"
+  },
+  {
+   "from": "空幕",
+   "to": "空幕",
+   "category": "物品"
+  },
+  {
+   "from": "米格尔区",
+   "to": "米格尔区",
+   "category": "地点"
+  },
+  {
+   "from": "粉爪大劫案",
+   "to": "粉爪大劫案",
+   "category": "活动"
+  },
+  {
+   "from": "粉爪银行",
+   "to": "粉爪银行",
+   "category": "地点"
+  },
+  {
+   "from": "纳库佩达公园",
+   "to": "纳库佩达公园",
+   "category": "地点"
+  },
+  {
+   "from": "绘空町",
+   "to": "绘空町",
+   "category": "地点"
+  },
+  {
+   "from": "翳",
+   "to": "翳",
+   "category": "角色"
+  },
+  {
+   "from": "艾尔菲德",
+   "to": "艾尔菲德",
+   "category": "角色"
+  },
+  {
+   "from": "薄荷",
+   "to": "薄荷",
+   "category": "角色"
+  },
+  {
+   "from": "覆纹",
+   "to": "覆纹",
+   "category": "机制"
+  },
+  {
+   "from": "诺提克桥",
+   "to": "诺提克桥",
+   "category": "地点"
+  },
+  {
+   "from": "谕石",
+   "to": "谕石",
+   "category": "货币"
+  },
+  {
+   "from": "质实骰子",
+   "to": "质实骰子",
+   "category": "货币"
+  },
+  {
+   "from": "轨外之境",
+   "to": "轨外之境",
+   "category": "活动"
+  },
+  {
+   "from": "达芙蒂尔",
+   "to": "达芙蒂尔",
+   "category": "角色"
+  },
+  {
+   "from": "阿德勒",
+   "to": "阿德勒",
+   "category": "角色"
+  },
+  {
+   "from": "阿拉克涅",
+   "to": "阿拉克涅",
+   "category": "Boss"
+  },
+  {
+   "from": "限定棋盘",
+   "to": "限定棋盘",
+   "category": "活动"
+  },
+  {
+   "from": "驱动块",
+   "to": "驱动块",
+   "category": "物品"
+  },
+  {
+   "from": "鬼郎丸",
+   "to": "鬼郎丸",
+   "category": "其他"
+  },
+  {
+   "from": "魔女之家",
+   "to": "魔女之家",
+   "category": "地点"
+  },
+  {
+   "from": "黑羽",
+   "to": "黑羽",
+   "category": "角色"
+  },
+  {
+   "from": "黯星",
+   "to": "黯星",
+   "category": "机制"
+  }
+ ]
+}

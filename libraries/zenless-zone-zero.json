@@ -1,0 +1,553 @@
+{
+ "schema": 1,
+ "id": "zenless-zone-zero",
+ "game": "绝区零",
+ "title": "绝区零",
+ "version": 1,
+ "authors": [],
+ "license": "CC0-1.0",
+ "note": "代理人、邦布、阵营、首领与玩法；含 3.x 新代理人。",
+ "updated": "2026-10-17",
+ "mappings": [
+  {
+   "from": "丁尼",
+   "to": "丁尼",
+   "category": "货币"
+  },
+  {
+   "from": "以太帷幕",
+   "to": "以太帷幕",
+   "category": "技能"
+  },
+  {
+   "from": "以骸",
+   "to": "以骸",
+   "category": "其他"
+  },
+  {
+   "from": "佩佩",
+   "to": "佩佩",
+   "category": "角色"
+  },
+  {
+   "from": "佩洛伊斯",
+   "to": "佩洛伊斯",
+   "category": "角色"
+  },
+  {
+   "from": "信号余波",
+   "to": "信号余波",
+   "category": "货币"
+  },
+  {
+   "from": "信号残响",
+   "to": "信号残响",
+   "category": "货币"
+  },
+  {
+   "from": "光映广场",
+   "to": "光映广场",
+   "category": "地点"
+  },
+  {
+   "from": "克拉蕾",
+   "to": "克拉蕾",
+   "category": "角色"
+  },
+  {
+   "from": "六分街",
+   "to": "六分街",
+   "category": "地点"
+  },
+  {
+   "from": "共鸣布",
+   "to": "共鸣布",
+   "category": "角色"
+  },
+  {
+   "from": "冥宁芙",
+   "to": "冥宁芙",
+   "category": "Boss"
+  },
+  {
+   "from": "凛刃",
+   "to": "凛刃",
+   "category": "机制"
+  },
+  {
+   "from": "刑侦特勤组",
+   "to": "刑侦特勤组",
+   "category": "阵营"
+  },
+  {
+   "from": "加密母带",
+   "to": "加密母带",
+   "category": "货币"
+  },
+  {
+   "from": "南宫",
+   "to": "南宫",
+   "category": "角色"
+  },
+  {
+   "from": "卫非地",
+   "to": "卫非地",
+   "category": "地点"
+  },
+  {
+   "from": "危局强袭战",
+   "to": "危局强袭战",
+   "category": "活动"
+  },
+  {
+   "from": "原装母带",
+   "to": "原装母带",
+   "category": "物品"
+  },
+  {
+   "from": "反制支援",
+   "to": "反制支援",
+   "category": "技能"
+  },
+  {
+   "from": "命破",
+   "to": "命破",
+   "category": "技能"
+  },
+  {
+   "from": "咔嚓仔",
+   "to": "咔嚓仔",
+   "category": "角色"
+  },
+  {
+   "from": "啥子蛇",
+   "to": "啥子蛇",
+   "category": "角色"
+  },
+  {
+   "from": "喧响值",
+   "to": "喧响值",
+   "category": "机制"
+  },
+  {
+   "from": "坎卜斯黑枝",
+   "to": "坎卜斯黑枝",
+   "category": "阵营"
+  },
+  {
+   "from": "墨丘利",
+   "to": "墨丘利",
+   "category": "角色"
+  },
+  {
+   "from": "外务筹策局",
+   "to": "外务筹策局",
+   "category": "阵营"
+  },
+  {
+   "from": "外策局",
+   "to": "外策局",
+   "category": "阵营"
+  },
+  {
+   "from": "天之算枢",
+   "to": "天之算枢",
+   "category": "地点"
+  },
+  {
+   "from": "妄想天使",
+   "to": "妄想天使",
+   "category": "阵营"
+  },
+  {
+   "from": "定制调频",
+   "to": "定制调频",
+   "category": "机制"
+  },
+  {
+   "from": "小光",
+   "to": "小光",
+   "category": "角色"
+  },
+  {
+   "from": "小维",
+   "to": "小维",
+   "category": "角色"
+  },
+  {
+   "from": "尼尼微",
+   "to": "尼尼微",
+   "category": "Boss"
+  },
+  {
+   "from": "左轮布",
+   "to": "左轮布",
+   "category": "角色"
+  },
+  {
+   "from": "巴特勒",
+   "to": "巴特勒",
+   "category": "角色"
+  },
+  {
+   "from": "布亚斯特",
+   "to": "布亚斯特",
+   "category": "地点"
+  },
+  {
+   "from": "布林格",
+   "to": "布林格",
+   "category": "Boss"
+  },
+  {
+   "from": "布连邦",
+   "to": "布连邦",
+   "category": "机制"
+  },
+  {
+   "from": "希格莉德",
+   "to": "希格莉德",
+   "category": "角色"
+  },
+  {
+   "from": "幽浮布",
+   "to": "幽浮布",
+   "category": "角色"
+  },
+  {
+   "from": "异放",
+   "to": "异放",
+   "category": "机制"
+  },
+  {
+   "from": "式舆防卫战",
+   "to": "式舆防卫战",
+   "category": "活动"
+  },
+  {
+   "from": "弗林特工坊",
+   "to": "弗林特工坊",
+   "category": "阵营"
+  },
+  {
+   "from": "影画",
+   "to": "影画",
+   "category": "机制"
+  },
+  {
+   "from": "感电",
+   "to": "感电",
+   "category": "机制"
+  },
+  {
+   "from": "拟真鏖战试炼",
+   "to": "拟真鏖战试炼",
+   "category": "活动"
+  },
+  {
+   "from": "提丰",
+   "to": "提丰",
+   "category": "Boss"
+  },
+  {
+   "from": "插头布",
+   "to": "插头布",
+   "category": "角色"
+  },
+  {
+   "from": "明心境",
+   "to": "明心境",
+   "category": "技能"
+  },
+  {
+   "from": "杜拉罕",
+   "to": "杜拉罕",
+   "category": "Boss"
+  },
+  {
+   "from": "极性紊乱",
+   "to": "极性紊乱",
+   "category": "机制"
+  },
+  {
+   "from": "枯萎之都",
+   "to": "枯萎之都",
+   "category": "活动"
+  },
+  {
+   "from": "格列佛探员",
+   "to": "格列佛探员",
+   "category": "角色"
+  },
+  {
+   "from": "死路屠夫",
+   "to": "死路屠夫",
+   "category": "Boss"
+  },
+  {
+   "from": "比克布利克",
+   "to": "比克布利克",
+   "category": "角色"
+  },
+  {
+   "from": "沉没回廊",
+   "to": "沉没回廊",
+   "category": "地点"
+  },
+  {
+   "from": "法厄同",
+   "to": "法厄同",
+   "category": "阵营"
+  },
+  {
+   "from": "洛克茜",
+   "to": "洛克茜",
+   "category": "角色"
+  },
+  {
+   "from": "派派",
+   "to": "派派",
+   "category": "角色"
+  },
+  {
+   "from": "流明",
+   "to": "流明",
+   "category": "机制"
+  },
+  {
+   "from": "潜能影像",
+   "to": "潜能影像",
+   "category": "机制"
+  },
+  {
+   "from": "澄辉坪",
+   "to": "澄辉坪",
+   "category": "地点"
+  },
+  {
+   "from": "烈霜",
+   "to": "烈霜",
+   "category": "机制"
+  },
+  {
+   "from": "热门卡司",
+   "to": "热门卡司",
+   "category": "活动"
+  },
+  {
+   "from": "焚昼余火",
+   "to": "焚昼余火",
+   "category": "Boss"
+  },
+  {
+   "from": "牲鬼",
+   "to": "牲鬼",
+   "category": "其他"
+  },
+  {
+   "from": "独家重映",
+   "to": "独家重映",
+   "category": "机制"
+  },
+  {
+   "from": "独家频段",
+   "to": "独家频段",
+   "category": "机制"
+  },
+  {
+   "from": "狮耶",
+   "to": "狮耶",
+   "category": "角色"
+  },
+  {
+   "from": "玄墨",
+   "to": "玄墨",
+   "category": "机制"
+  },
+  {
+   "from": "白银小队",
+   "to": "白银小队",
+   "category": "阵营"
+  },
+  {
+   "from": "空域巡戍局",
+   "to": "空域巡戍局",
+   "category": "阵营"
+  },
+  {
+   "from": "算枢局",
+   "to": "算枢局",
+   "category": "地点"
+  },
+  {
+   "from": "结使",
+   "to": "结使",
+   "category": "其他"
+  },
+  {
+   "from": "绳网",
+   "to": "绳网",
+   "category": "其他"
+  },
+  {
+   "from": "罗凯利法",
+   "to": "罗斯凯利法",
+   "category": "地点"
+  },
+  {
+   "from": "罗斯凯利法",
+   "to": "罗斯凯利法",
+   "category": "地点"
+  },
+  {
+   "from": "艾丝弥小姐",
+   "to": "艾丝弥小姐",
+   "category": "角色"
+  },
+  {
+   "from": "艾瑞儿",
+   "to": "艾瑞儿",
+   "category": "角色"
+  },
+  {
+   "from": "艾米莉安",
+   "to": "艾米莉安",
+   "category": "角色"
+  },
+  {
+   "from": "菲林",
+   "to": "菲林",
+   "category": "货币"
+  },
+  {
+   "from": "菲林底片",
+   "to": "菲林底片",
+   "category": "货币"
+  },
+  {
+   "from": "菲欧妮",
+   "to": "菲欧妮",
+   "category": "角色"
+  },
+  {
+   "from": "蕾米",
+   "to": "蕾米",
+   "category": "角色"
+  },
+  {
+   "from": "蕾米埃尔",
+   "to": "蕾米埃尔",
+   "category": "角色"
+  },
+  {
+   "from": "虚狩",
+   "to": "虚狩",
+   "category": "其他"
+  },
+  {
+   "from": "蛇蛇",
+   "to": "蛇蛇",
+   "category": "角色"
+  },
+  {
+   "from": "贝果计划",
+   "to": "贝果计划",
+   "category": "活动"
+  },
+  {
+   "from": "赛维里安",
+   "to": "赛维里安",
+   "category": "角色"
+  },
+  {
+   "from": "赤红莫库斯",
+   "to": "赤红莫库斯",
+   "category": "角色"
+  },
+  {
+   "from": "超极杰克",
+   "to": "超极杰克",
+   "category": "角色"
+  },
+  {
+   "from": "辉岭石矿场",
+   "to": "辉岭石矿场",
+   "category": "地点"
+  },
+  {
+   "from": "达识结社",
+   "to": "达识结社",
+   "category": "阵营"
+  },
+  {
+   "from": "连携技",
+   "to": "连携技",
+   "category": "技能"
+  },
+  {
+   "from": "迷失之地",
+   "to": "迷失之地",
+   "category": "活动"
+  },
+  {
+   "from": "迷宫诡域",
+   "to": "迷宫诡域",
+   "category": "活动"
+  },
+  {
+   "from": "邦布",
+   "to": "邦布",
+   "category": "其他"
+  },
+  {
+   "from": "邦布券",
+   "to": "邦布券",
+   "category": "货币"
+  },
+  {
+   "from": "都市秩序部",
+   "to": "都市秩序部",
+   "category": "阵营"
+  },
+  {
+   "from": "锋御",
+   "to": "锋御",
+   "category": "技能"
+  },
+  {
+   "from": "阿全",
+   "to": "阿全",
+   "category": "角色"
+  },
+  {
+   "from": "阿崔巡查",
+   "to": "阿崔巡查",
+   "category": "角色"
+  },
+  {
+   "from": "青溟司命",
+   "to": "青溟司命",
+   "category": "角色"
+  },
+  {
+   "from": "音擎",
+   "to": "音擎",
+   "category": "物品"
+  },
+  {
+   "from": "飚速布",
+   "to": "飚速布",
+   "category": "角色"
+  },
+  {
+   "from": "马娘",
+   "to": "马娘",
+   "category": "角色"
+  },
+  {
+   "from": "鲨牙布",
+   "to": "鲨牙布",
+   "category": "角色"
+  }
+ ]
+}
