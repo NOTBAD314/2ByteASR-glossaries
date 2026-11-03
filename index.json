@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "serial": 1,
- "generated": "2026-10-17",
+ "serial": 2,
+ "generated": "2026-11-04",
  "license": "CC0-1.0",
  "libraries": [
   {
@@ -78,6 +78,23 @@
    "authors": [],
    "note": "含实况里核对过的误听改字规则；S4「月涌狂想」新精灵已收录。",
    "updated": "2026-10-17"
+  },
+  {
+   "id": "teamfight-tactics-zh-cn",
+   "game": "云顶之弈",
+   "title": "云顶之弈（简体中文热词）",
+   "version": 1,
+   "rows": 671,
+   "aliases": 0,
+   "path": "libraries/teamfight-tactics-zh-cn.json",
+   "sha256": "ef93bd4c31e5eee72f9435fd428c733577944f1099300bf40154c238b05a9d4a",
+   "size": 62266,
+   "license": "CC0-1.0",
+   "authors": [
+    "NOTBAD314"
+   ],
+   "note": "用户提供的TFT英中对照词表中的中文标准名；无英文改字规则。英文→简体中文对照见仓库translation-libraries目录。未确认具体赛季覆盖。",
+   "updated": "2026-11-04"
   },
   {
    "id": "valorant",

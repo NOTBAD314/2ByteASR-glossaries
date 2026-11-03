@@ -1,0 +1,4049 @@
+{
+ "version": 1,
+ "enabled": true,
+ "selected_ids": [
+  "teamfight-tactics-en-zh-hans"
+ ],
+ "libraries": [
+  {
+   "id": "teamfight-tactics-en-zh-hans",
+   "name": "云顶之弈（英语→简体中文）",
+   "source_language": "en",
+   "target_language": "zh-Hans",
+   "terms": [
+    {
+     "source": "Abandon Ship",
+     "target": "弃船",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Adaptive Helm",
+     "target": "适应性头盔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Adaptor",
+     "target": "魔战士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Advanced Loan",
+     "target": "高级贷款",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Advanced Loan+",
+     "target": "高级贷款+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Aegis of Dawn",
+     "target": "黎明圣盾",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Aegis of Dusk",
+     "target": "黄昏圣盾",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Aftershock",
+     "target": "余震",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ahri",
+     "target": "阿狸",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Akali",
+     "target": "阿卡丽",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Alistar",
+     "target": "阿利斯塔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "All Fives",
+     "target": "全5费商店",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "All Fours",
+     "target": "全4费商店",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "All Ones",
+     "target": "全1费商店",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "All Threes",
+     "target": "全3费商店",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "All Twos",
+     "target": "全2费商店",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Alune",
+     "target": "拉露恩",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Amumu",
+     "target": "阿木木",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Animate Shop",
+     "target": "活体商店",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Apex Predator",
+     "target": "顶级掠食者",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Aphelios",
+     "target": "厄斐琉斯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Apprentice",
+     "target": "学徒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Arcane Viktor-y",
+     "target": "双城赢家",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Archangel's Staff",
+     "target": "大天使之杖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Artifactinate",
+     "target": "神器化",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ascension",
+     "target": "飞升",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ashe",
+     "target": "艾希",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Attuned",
+     "target": "月华神女",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Augmented Power",
+     "target": "强化之能量",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Avatar",
+     "target": "自然之力！大元素使",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Azir",
+     "target": "阿兹尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "B.F. Sword",
+     "target": "暴风大剑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Backline Blueprint",
+     "target": "后排蓝图",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Backrow Star",
+     "target": "后排之星",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Backup Bows",
+     "target": "战时补给：反曲之弓",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Band of Thieves",
+     "target": "窃贼帮派",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Band of Thieves II",
+     "target": "窃贼帮派 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Band of Thieves II+",
+     "target": "窃贼帮派 II+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Band of Thieves II++",
+     "target": "窃贼帮派 II++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bark Armor",
+     "target": "树皮护甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Baron's Lair",
+     "target": "男爵幻域",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Barrier",
+     "target": "屏障",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Barter",
+     "target": "以物易物",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bear's Visit",
+     "target": "蛮熊降临",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Beast Within",
+     "target": "兽性本能",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Beast Within+",
+     "target": "兽性本能+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Beggar's Wisp",
+     "target": "仙灵的怜悯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Belt Overflow",
+     "target": "腰带溢流",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Big Boom",
+     "target": "大爆炸",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Big Grab Bag",
+     "target": "大百宝袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Big Guns",
+     "target": "大腕",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Birthday Present",
+     "target": "生日礼物",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Birthday Reunion",
+     "target": "生日聚会",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blackthorn",
+     "target": "黑荆棘",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blackthorn Emblem",
+     "target": "黑荆棘纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blast Potion",
+     "target": "爆炸药水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blaze",
+     "target": "炽焰",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blighting Jewel",
+     "target": "枯萎珠宝",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blood Money",
+     "target": "染血之币",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blood Ritual",
+     "target": "血祭",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blood and Iron",
+     "target": "鲜血与铁",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bloodthirster",
+     "target": "饮血剑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blossom",
+     "target": "灵魂莲华",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blossom Emblem",
+     "target": "灵魂莲华纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blossom's Call",
+     "target": "绽灵花的约定",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Blue Buff",
+     "target": "蓝霸符",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bodyguard Training",
+     "target": "利落保镖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bonus Gift",
+     "target": "意外之礼",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bonus Gift+",
+     "target": "意外之礼+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Booster Pack",
+     "target": "扩展包",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Booster Pack+",
+     "target": "扩展包+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Booster Pack++",
+     "target": "扩展包++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Booster Shot",
+     "target": "强化激素",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Border Village",
+     "target": "边境村庄",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Borrowed Gear",
+     "target": "借来的装备",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bounty Seeker",
+     "target": "赏金猎人",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Boxing Lessons",
+     "target": "拳击课程",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bramble Vest",
+     "target": "棘刺背心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Brambleback",
+     "target": "绯红印记树怪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Branching Out",
+     "target": "节外生枝",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Branching Out+",
+     "target": "节外生枝+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Brawler",
+     "target": "斗士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Brawler Emblem",
+     "target": "斗士纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bronze For Life I",
+     "target": "终身黄铜 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bronze For Life II",
+     "target": "终身黄铜 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bronze Spoon",
+     "target": "铜汤匙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Build A Bud",
+     "target": "来个好伙计",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bulwark",
+     "target": "壁垒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Bunch-o'-Belts",
+     "target": "腰带批发",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Buried Treasures III",
+     "target": "珍藏财宝 III",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Caitlyn",
+     "target": "凯特琳",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Calculated Loss",
+     "target": "存心失利",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Call To Chaos",
+     "target": "混沌召唤",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Called Shot",
+     "target": "进攻宣告",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Camille",
+     "target": "卡蜜尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Capital Gains I",
+     "target": "资本利得 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Capital Gains II",
+     "target": "资本利得 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Caretaker's Ally",
+     "target": "游神的盟友",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Caretaker's Favor",
+     "target": "游神的眷顾",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Carve a Path",
+     "target": "战时补给：暴风大剑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cassiopeia",
+     "target": "卡西奥佩娅",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Caustic",
+     "target": "帝王斑蝶",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Celestial Blessing I",
+     "target": "星界恩典I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Celestial Blessing II",
+     "target": "星界赐福 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Celestial Blessing III",
+     "target": "星界赐福 III",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Chain Vest",
+     "target": "锁子甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Challenger's Grace",
+     "target": "挑战者的优雅",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Champ Delivery",
+     "target": "弈子配送",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Champ Delivery+",
+     "target": "弈子配送+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Champ Delivery++",
+     "target": "弈子配送++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Chosen of the Sun",
+     "target": "太阳的抉择",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cinderling",
+     "target": "绯红树怪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Circle of Elders",
+     "target": "长者之环",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Clear Mind",
+     "target": "清晰头脑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Clockwork Accelerator",
+     "target": "发条增速器",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Clone Companion",
+     "target": "克隆弈子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cluttered Mind",
+     "target": "纷乱头脑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cognitive Overload",
+     "target": "认知过载",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cognitive Tax",
+     "target": "认知税",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cognitive Tax+",
+     "target": "认知税+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Coin Flip",
+     "target": "抛硬币",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Combust",
+     "target": "易燃物",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Comeback Story",
+     "target": "绝境反击",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Commerce Core",
+     "target": "贸易中心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Component Bounty",
+     "target": "散件赏金",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Component Buffet",
+     "target": "基础装备自助餐",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Component Quest",
+     "target": "基础装备大冒险",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Construct a Companion",
+     "target": "挑个好伙计！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Consuming Flora",
+     "target": "致命丽花",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cooking Pot",
+     "target": "金色炊具",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Coronation",
+     "target": "加冕礼",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Corrosion",
+     "target": "腐蚀",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Counterspell",
+     "target": "法术反制",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Coven",
+     "target": "魔女",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Coven Acolyte",
+     "target": "女巫使魔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Coven Emblem",
+     "target": "魔女纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Crafted Crafting",
+     "target": "精心打造",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Crownguard",
+     "target": "冕卫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cry Me A River",
+     "target": "泪流成河",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Crystal Ball",
+     "target": "占卜水晶球",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Curio Cart",
+     "target": "珍品摆摊车",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cursed Crown",
+     "target": "诅咒冠冕",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cutpurse",
+     "target": "梁上君子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cybernetic Implants",
+     "target": "源计划植入",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Cybernetic Uplink",
+     "target": "源计划上行链路",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Dark Ritual",
+     "target": "黑暗仪式",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Dawncore",
+     "target": "黎明核心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Deadlier Blades",
+     "target": "更要命的战刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Deadlier Caps",
+     "target": "更要命的帽子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Deathblade",
+     "target": "死亡之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Defender",
+     "target": "护卫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Defender Emblem",
+     "target": "护卫纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Diana",
+     "target": "黛安娜",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Die Roll",
+     "target": "掷骰子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Diversified",
+     "target": "多样化",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Doodad Bag",
+     "target": "小玩具包",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Doodad Jar",
+     "target": "小玩具罐",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Doodad Sack",
+     "target": "小玩具袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Double Trouble",
+     "target": "好事成双",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Downpour",
+     "target": "倾盆大雨",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Dragon's Claw",
+     "target": "巨龙之爪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Draven",
+     "target": "德莱文",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Drought",
+     "target": "干旱",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Dummify",
+     "target": "假人化",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Duo Queue",
+     "target": "双排",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Early Fix",
+     "target": "防微杜渐",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Early Learnings",
+     "target": "宝宝学院",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Eclipse",
+     "target": "日月双蚀",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Edge of Night",
+     "target": "夜之锋刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Elder Dragon",
+     "target": "远古巨龙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Elderwood",
+     "target": "永恒之森",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Elderwood Emblem",
+     "target": "永恒之森纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Electrocharge I",
+     "target": "电火花 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Electrocharge II",
+     "target": "电火花 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Elise",
+     "target": "伊莉丝",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Embiggen",
+     "target": "巨化术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Emerald Aspect",
+     "target": "宝石骑士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Epic Rolldown",
+     "target": "8级D干的传说",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Epoch",
+     "target": "新纪元",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Epoch+",
+     "target": "新纪元+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Essence Theft",
+     "target": "摄魂夺魄",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Eternal Pact",
+     "target": "永恒契约",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Evenshroud",
+     "target": "薄暮法袍",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Exclusive Customization",
+     "target": "专属定制",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Executioner",
+     "target": "裁决使",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Executioner Emblem",
+     "target": "裁决使纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Expected Unexpectedness",
+     "target": "意料之中的意外",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Expedition",
+     "target": "远征",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Experienced",
+     "target": "老练",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Explosive Growth",
+     "target": "爆炸式增长",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Explosive Growth+",
+     "target": "爆炸式增长+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Extra Buckles",
+     "target": "战时补给：巨人腰带",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ezreal",
+     "target": "伊泽瑞尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "FOURcing",
+     "target": "四之力",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Fae",
+     "target": "花仙子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Fae Emblem",
+     "target": "花仙子纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Feeling Lucky",
+     "target": "手气不错",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Fellowship",
+     "target": "贴贴",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Fertilize",
+     "target": "肥料",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Fiddlesticks",
+     "target": "费德提克",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Field of Mice",
+     "target": "小人国",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Find Your Center",
+     "target": "C位的觉悟",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Fishbones",
+     "target": "鱼骨头",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flame On",
+     "target": "烧起来",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flash Fire",
+     "target": "爆燃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flexible",
+     "target": "灵活",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flickerblades",
+     "target": "纳沃利烁刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flip Frenzy",
+     "target": "疯狂掷币人",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flood",
+     "target": "洪涝",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flora Fatalis",
+     "target": "绝命花妖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flora Fatalis Emblem",
+     "target": "绝命花妖纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flow",
+     "target": "行云流水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Flowing Tears",
+     "target": "战时补给：女神之泪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Focused Fire",
+     "target": "集中火力",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Forbidden Idol",
+     "target": "禁忌雕像",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Forest Guide",
+     "target": "森林向导",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Forest Mage",
+     "target": "森林魔法师",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Forest Twins",
+     "target": "森林多胞胎",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Forge A Friend",
+     "target": "锻造挚友",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Forged In Strength",
+     "target": "神力天铸",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Found Friend",
+     "target": "找个朋友",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Freeroller",
+     "target": "免费刷新术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Frontline Foundation",
+     "target": "前线地基",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Frying Pan",
+     "target": "金锅锅",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Future Focused",
+     "target": "高瞻远瞩",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gain 21 Gold",
+     "target": "获得21金币",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gambler's Blade",
+     "target": "投机者之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gargoyle Stoneplate",
+     "target": "石像鬼石板甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Giant Growth",
+     "target": "巨型增长",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Giant Slayer",
+     "target": "巨人杀手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Giant and Mighty",
+     "target": "大而有力",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Giant's Aura",
+     "target": "巨人光环",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Giant's Belt",
+     "target": "巨人腰带",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gilded Steel",
+     "target": "镀金钢铁",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Glass Cannon I",
+     "target": "玻璃大炮 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Glass Cannon II",
+     "target": "玻璃大炮 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gnar",
+     "target": "纳尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Going Long",
+     "target": "遥遥领先",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gold Collector",
+     "target": "金币收集者",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gold Destiny",
+     "target": "黄金命运",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gold Destiny+",
+     "target": "黄金命运+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Golden Gamble",
+     "target": "黄金赌约",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Golden Gamble+",
+     "target": "黄金赌约+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Golden Gamble++",
+     "target": "黄金赌约++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Golden Goose",
+     "target": "招财猫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Golden Road",
+     "target": "黄金之路",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Good For Something I",
+     "target": "有用之材 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Good Loss",
+     "target": "输得漂亮",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Grandmaster",
+     "target": "奇境宗师",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Greater Chaos",
+     "target": "拼一把大的！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Greenfather",
+     "target": "翠神",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Gromp",
+     "target": "魔沼蛙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Group Hug I",
+     "target": "拥抱 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Group Hug II",
+     "target": "拥抱 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Grow Up",
+     "target": "长大",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Guinsoo's Rageblade",
+     "target": "鬼索的狂暴之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hand Of Baron",
+     "target": "男爵之手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hand Of Justice",
+     "target": "正义之手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hard Bargain",
+     "target": "砍价高手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hard Commit",
+     "target": "硬性承诺",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Healing Orbs I",
+     "target": "治疗法球 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Healing Orbs II",
+     "target": "治疗法球 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Healing Pool",
+     "target": "治疗池",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Health Potion",
+     "target": "生命药水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Heart of Steel",
+     "target": "心之钢",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Heated Rivalry",
+     "target": "鏖战不休",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hecarim",
+     "target": "赫卡里姆",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hedge Fund",
+     "target": "对冲基金",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hellfire Hatchet",
+     "target": "恶火小斧",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hero Of Prophecy",
+     "target": "预言之子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hero's Entrance",
+     "target": "英雄登场",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Heroic Grab Bag",
+     "target": "英勇福袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Heroic Grab Bag+",
+     "target": "英勇福袋+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Heroic Grab Bag++",
+     "target": "英勇福袋++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Heroic Sacrifice",
+     "target": "英勇就义",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hextech Gunblade",
+     "target": "海克斯科技枪刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hireling",
+     "target": "雇佣兵",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hold the Line",
+     "target": "坚守防线",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Homing Fireflies",
+     "target": "萤火虫之家",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Horizon Focus",
+     "target": "视界专注",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hugify",
+     "target": "巨大化",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hullcrusher",
+     "target": "碎舰者",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hummingbird",
+     "target": "蜂鸟",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hunter",
+     "target": "猎人",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hunter Emblem",
+     "target": "猎人纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Hustler",
+     "target": "花到上头",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Idle Craftsman",
+     "target": "闲散工匠",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Improved Reach",
+     "target": "瞄准镜",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Inferno",
+     "target": "地狱火",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Inferno Emblem",
+     "target": "地狱火纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Infinity Edge",
+     "target": "无尽之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Infinity Force",
+     "target": "三相之力",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Infinity Protection",
+     "target": "三相庇护",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Infliction",
+     "target": "折磨",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Invested+",
+     "target": "投资+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Invested++",
+     "target": "投资++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Investment Strategy I",
+     "target": "投资策略 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Investment Strategy II",
+     "target": "投资策略 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Invoker",
+     "target": "神谕",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Invoker Emblem",
+     "target": "神谕纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ionic Spark",
+     "target": "离子火花",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Iron Assets",
+     "target": "黑铁资产",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Iron Core",
+     "target": "钢铁核心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ironwood",
+     "target": "坚硬木材",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "It's Me Baby",
+     "target": "是我，宝贝！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Item Extraction",
+     "target": "装备提炼",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Item Grab Bag I",
+     "target": "装备百宝袋 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ivern",
+     "target": "艾翁",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Jeweled Gauntlet",
+     "target": "珠光护手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Jeweled Lotus I",
+     "target": "珠光莲花 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Jeweled Lotus II",
+     "target": "珠光莲花 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Journeyman",
+     "target": "旅行者",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Juggernaut",
+     "target": "主宰",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Juggernaut Emblem",
+     "target": "主宰纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Jungling",
+     "target": "野区",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Karma",
+     "target": "卡尔玛",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kayle",
+     "target": "凯尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kennen",
+     "target": "凯南",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kha'Zix",
+     "target": "卡兹克",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kick Start",
+     "target": "博弈开启",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Killer's Regret",
+     "target": "刽子手的悔恨",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Killing Frenzy",
+     "target": "屠戮狂暴",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kingslayer",
+     "target": "弑君突刺",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Knick-Knack Bag",
+     "target": "小饰品包",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Knick-Knack Jar",
+     "target": "小饰品罐",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Knick-Knack Sack",
+     "target": "小饰品袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kobuko",
+     "target": "可酷伯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kog'Maw",
+     "target": "克格莫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Kraken's Fury",
+     "target": "海妖之怒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Krug",
+     "target": "远古石甲虫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Last Whisper",
+     "target": "最后的轻语",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Late Bloomer",
+     "target": "大器晚成",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Late Game Scaling",
+     "target": "后期收益",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Late Game Specialist",
+     "target": "后期专家",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Latent Forge",
+     "target": "休眠锻炉",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "LeBlanc",
+     "target": "乐芙兰",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Legion Of Threes",
+     "target": "三幻神",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Leona",
+     "target": "蕾欧娜",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lesser Chaos",
+     "target": "拼一把小的！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Level Up!",
+     "target": "升级咯！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lich Bane",
+     "target": "巫妖之祸",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Life Debt",
+     "target": "以命为注",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lifebloom",
+     "target": "生命花",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lightning Storm",
+     "target": "闪电风暴",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lightning Strike",
+     "target": "闪电打击",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lightshield Crest",
+     "target": "光盾徽章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lillia",
+     "target": "莉莉娅",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Living Forge",
+     "target": "活体锻炉",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Living Soil",
+     "target": "活体土壤",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Loaded Dice",
+     "target": "灌铅骰子",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lost Travelers",
+     "target": "迷路的游客",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lucky 7",
+     "target": "幸运7",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lucky Gloves",
+     "target": "幸运手套",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lucky Gloves+",
+     "target": "幸运手套+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Luden's Tempest",
+     "target": "卢登的激荡",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lunar",
+     "target": "月蚀骑士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lunar Emblem",
+     "target": "月蚀骑士纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Lux",
+     "target": "拉克丝",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Luxury Subscription",
+     "target": "奢侈品订购",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Magic Roll",
+     "target": "魔法投掷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Major Gambit",
+     "target": "高阶胜负手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Major Polymorph",
+     "target": "高阶变形术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Makeshift Armor I",
+     "target": "应急护甲 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Makeshift Armor II",
+     "target": "应急护甲 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Malicious Monetization",
+     "target": "恶意货币化",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Malphite",
+     "target": "墨菲特",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mama Beak",
+     "target": "深红锋喙鸟",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mana Potion",
+     "target": "法力药水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mana-Rich Soil",
+     "target": "富魔之壤",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Manazane",
+     "target": "魔蕴",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Maokai",
+     "target": "茂凯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Marksmen's Gale",
+     "target": "射手狂风",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Marksmen's Marks",
+     "target": "射手标记",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Master Yi",
+     "target": "易",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Master of All Origins",
+     "target": "创世神",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Max Build",
+     "target": "顶尖构筑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Memorial Dummy",
+     "target": "衣冠冢",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mercenary Force",
+     "target": "金钱之力",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Middle Path",
+     "target": "中央大道",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Min-Max",
+     "target": "可大可小",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Minor Blood Ritual",
+     "target": "小型血祭",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Minor Gambit",
+     "target": "低阶胜负手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Minor Polymorph",
+     "target": "低阶变形术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Missed Connections",
+     "target": "别再错过",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mitosis",
+     "target": "有丝分裂",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mittens",
+     "target": "连指手套",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Mogul'sMail",
+     "target": "大亨之铠",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Money Hungry",
+     "target": "贪财",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Money Hungry+",
+     "target": "贪财+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Money Monsoon",
+     "target": "摇钱树",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Monolith",
+     "target": "魔岩巨兽",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Moonlight Ritual",
+     "target": "月光仪式",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Moonrise",
+     "target": "皓月当空",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Morellonomicon",
+     "target": "莫雷洛秘典",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Morgana",
+     "target": "莫甘娜",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Murkwolf",
+     "target": "暗影狼",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "NO SCOUT NO PIVOT",
+     "target": "不侦察，不变阵",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nashor's Tooth",
+     "target": "纳什之牙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nature's Ally",
+     "target": "自然之友",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nature's Shelter",
+     "target": "自然庇护所",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nature's Wrath",
+     "target": "自然之怒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Needlessly Large Rod",
+     "target": "无用大棒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Negatron Cloak",
+     "target": "负极斗篷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nesting Anvils",
+     "target": "锻造器套娃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nesting Anvils+",
+     "target": "锻造器套娃+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nesting Dolls",
+     "target": "弈子套娃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Nidalee",
+     "target": "奈德丽",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Old Growth",
+     "target": "远古树精",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Omega Riftbeast",
+     "target": "欧米茄之怪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "One Buff Two Buff",
+     "target": "1个霸符，2个霸符",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "One Two Five!",
+     "target": "一，二，五！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "One, Two, Five!",
+     "target": "一，二，五！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ones Two Three",
+     "target": "一一二三",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ornn",
+     "target": "奥恩",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pandora's Bench",
+     "target": "潘朵拉的备战席",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pandora's Items I",
+     "target": "潘朵拉的装备 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pandora's Items II",
+     "target": "潘朵拉的装备 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pandora's Items III",
+     "target": "潘朵拉的装备 III",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Partial Ascension",
+     "target": "部分飞升",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Patience Is A Virtue",
+     "target": "耐心是一种美德",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Patient Study",
+     "target": "耐心学习",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Payday",
+     "target": "庆功宴",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pebbles",
+     "target": "苍蓝哨戒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Peddler",
+     "target": "小贩",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Petrified Dummy",
+     "target": "石化术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Petrify Shields",
+     "target": "破盾秘法",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Phantom Armor",
+     "target": "幻影护甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Phantom Emblem",
+     "target": "幻影纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Phantom Gloves",
+     "target": "幻影手套",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Phantom Splash",
+     "target": "幻影浪花",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Phantom Vest",
+     "target": "幻影背心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pilfer",
+     "target": "挖角",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Plated Shields",
+     "target": "镀板护盾",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Plot Armor",
+     "target": "应急护盾",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Pocket Change",
+     "target": "零花钱",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Polymorph",
+     "target": "变形术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Portable Forge",
+     "target": "便携锻炉",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Potioncraft",
+     "target": "药学博士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Potted Lifebloom",
+     "target": "盆栽生命花",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Potted Stonebark",
+     "target": "盆栽石皮树",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Preppers",
+     "target": "未雨绸缪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Primal",
+     "target": "野兽之灵",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Primal Emblem",
+     "target": "野兽之灵纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Prismatic Destiny",
+     "target": "棱彩命运",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Prismatic Destiny+",
+     "target": "棱彩命运+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Prismatic Ticket",
+     "target": "棱彩门票",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Prolific Power",
+     "target": "元气满满",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Promised Protection",
+     "target": "承诺之护",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Propagate",
+     "target": "繁殖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Protector's Vow",
+     "target": "圣盾使的誓约",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Quick Streaks",
+     "target": "连败连胜才能连鸡",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Quicken",
+     "target": "加速",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Quicksilver",
+     "target": "水银",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rabadon's Deathcap",
+     "target": "灭世者的死亡之帽",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Adaptive Helm",
+     "target": "光明版适应性头盔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Archangel's Staff",
+     "target": "光明版大天使之杖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Blast Potion",
+     "target": "光明版爆炸药水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Bloodthirster",
+     "target": "光明版饮血剑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Blue Buff",
+     "target": "光明版蓝霸符",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Bramble Vest",
+     "target": "光明版棘刺背心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Crownguard",
+     "target": "光明版冕卫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Deathblade",
+     "target": "光明版死亡之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Dragon's Claw",
+     "target": "光明版巨龙之爪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Edge of Night",
+     "target": "光明版夜之锋刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Evenshroud",
+     "target": "光明版薄暮法袍",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Gargoyle Stoneplate",
+     "target": "光明版石像鬼石板甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Giant Slayer",
+     "target": "光明版巨人杀手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Guinsoo's Rageblade",
+     "target": "光明版鬼索的狂暴之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Hand of Justice",
+     "target": "光明版正义之手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Health Potion",
+     "target": "光明版生命药水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Hextech Gunblade",
+     "target": "光明版海克斯科技枪刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Infinity Edge",
+     "target": "光明版无尽之刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Ionic Spark",
+     "target": "光明版离子火花",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Jeweled Gauntlet",
+     "target": "光明版珠光护手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Kraken's Fury",
+     "target": "光明版海妖之怒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Last Whisper",
+     "target": "光明版最后的轻语",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Mana Potion",
+     "target": "光明版法力药水",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Morellonomicon",
+     "target": "光明版莫雷洛秘典",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Nashor's Tooth",
+     "target": "光明版纳什之牙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Protector's Vow",
+     "target": "光明版圣盾使的誓约",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Quicksilver",
+     "target": "光明版水银",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Rabadon's Deathcap",
+     "target": "光明版灭世者的死亡之帽",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Rascal",
+     "target": "光明无赖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Red Buff",
+     "target": "光明版红霸符",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Relics",
+     "target": "光明圣物",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Spear of Shojin",
+     "target": "光明版朔极之矛",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Spirit Visage",
+     "target": "光明版振奋盔甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Steadfast Heart",
+     "target": "光明版坚定之心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Sterak's Gage",
+     "target": "光明版斯特拉克的挑战护手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Striker's Flail",
+     "target": "光明版强袭者的链枷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Sunfire Cape",
+     "target": "光明版日炎斗篷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Thief's Gloves",
+     "target": "光明版窃贼手套",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Titan's Resolve",
+     "target": "光明版泰坦的坚决",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Void Staff",
+     "target": "光明版虚空之杖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiant Warmog's Armor",
+     "target": "光明版狂徒铠甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Radiantize",
+     "target": "光明化",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rain",
+     "target": "泪雨",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rakan",
+     "target": "洛",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rammus",
+     "target": "拉莫斯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rapid Firecannon",
+     "target": "疾射火炮",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rapidfire",
+     "target": "迅捷射手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rapidfire Emblem",
+     "target": "迅捷射手纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ravager",
+     "target": "狂战士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ravager Emblem",
+     "target": "狂战士纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Recombobulator",
+     "target": "变形重组器",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Recurve Bow",
+     "target": "反曲之弓",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Red Buff",
+     "target": "红霸符",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Refreshing Light",
+     "target": "焕新之光",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Regeneration",
+     "target": "回复",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rek'Sai",
+     "target": "雷克塞",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rengar",
+     "target": "雷恩加尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Replication",
+     "target": "反响",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Residual Magic",
+     "target": "残留魔力",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Residual Magic +",
+     "target": "残留魔力+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Residual Magic ++",
+     "target": "残留魔力++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Resistant",
+     "target": "抵抗",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Retribution",
+     "target": "正义报复",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Revenge",
+     "target": "复仇",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ride the Wave",
+     "target": "顺流而下",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Riftbeast",
+     "target": "峡谷野怪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rival",
+     "target": "宿敌",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rolling Bones",
+     "target": "骨头滚滚",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Rolling For Days",
+     "target": "D个痛快！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Roly-Polys",
+     "target": "不倒翁",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Salvage Bin",
+     "target": "打捞桶",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Salvage Bin+",
+     "target": "打捞桶+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Salvager",
+     "target": "打捞术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Scrappy",
+     "target": "零碎",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Scuttlecrab",
+     "target": "峡谷迅捷蟹",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Search Party",
+     "target": "搜查队",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Seeker's Armguard",
+     "target": "探索者的护臂",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sejuani",
+     "target": "瑟庄妮",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sentinel",
+     "target": "苍蓝雕纹魔像",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Seraphim's Staff",
+     "target": "炽天使之拥",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sett",
+     "target": "瑟提",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Shen",
+     "target": "慎",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Shimmerscale Essence",
+     "target": "金鳞精萃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Shopping Spree",
+     "target": "大买特买",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Silver Destiny",
+     "target": "白银命运",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Silver Destiny+",
+     "target": "白银命运+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Silver Destiny++",
+     "target": "白银命运++",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Silver Spoon",
+     "target": "银汤匙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Silvermere Dawn",
+     "target": "密银黎明",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sinister Deal",
+     "target": "不祥交易",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sivir",
+     "target": "希维尔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Slammin'",
+     "target": "物尽其用",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Slammin'+",
+     "target": "物尽其用+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Slice of Life",
+     "target": "人生切片",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Slightly Magic Roll",
+     "target": "轻量魔法投掷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Slow Study",
+     "target": "慢速学习",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Small Furry Friend",
+     "target": "毛茸茸小朋友",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Small Grab Bag",
+     "target": "小小福袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Smurfing",
+     "target": "炸鱼行为",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Snacktime!",
+     "target": "点心时间到！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Solar",
+     "target": "日蚀骑士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Solar Gift",
+     "target": "日蚀之礼",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Solitude's Cloak",
+     "target": "独行斗篷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Solo Leveling",
+     "target": "独自升级",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Solo Plate",
+     "target": "单身板甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Soraka",
+     "target": "索拉卡",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Soul Awakening",
+     "target": "灵魂唤醒",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sparring Gloves",
+     "target": "拳套",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spatula",
+     "target": "金铲铲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spear of Shojin",
+     "target": "朔极之矛",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Speedy Double Kill",
+     "target": "一波带走俩",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spellweaver",
+     "target": "法师",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spellweaver Emblem",
+     "target": "法师纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spirit Of Redemption",
+     "target": "救赎盔甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spirit Visage",
+     "target": "振奋盔甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spreading Roots",
+     "target": "蔓延之根",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Spreading Roots+",
+     "target": "蔓延之根+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sprykin",
+     "target": "约德尔人和朋友",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sprykin Emblem",
+     "target": "约德尔人和朋友纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Staffsmith",
+     "target": "杖之工匠",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Stand Alone",
+     "target": "孤身站场",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Stand United",
+     "target": "联合作战",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Starfall",
+     "target": "星落",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Starting Town",
+     "target": "新手村",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Statikk Shiv",
+     "target": "斯塔缇克电刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Steadfast Heart",
+     "target": "坚定之心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Stealthy",
+     "target": "鬼鬼祟祟",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sterak's Gage",
+     "target": "斯特拉克的挑战护手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Stonebark Tree",
+     "target": "石皮树",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Striker's Flail",
+     "target": "强袭者的链枷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Summoner",
+     "target": "召唤师",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sun and Moon",
+     "target": "日月同辉",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sun and Moon+",
+     "target": "日月同辉+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sunfire Cape",
+     "target": "日炎斗篷",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sunfire Sorcery",
+     "target": "日炎巫术",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Supercritical",
+     "target": "超级暴击",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sweet Treats",
+     "target": "甜点",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Sword Overflow",
+     "target": "大剑溢流",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Swordsmith",
+     "target": "剑之工匠",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "TONS of Stats!",
+     "target": "成吨的属性！",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tactician's Cape",
+     "target": "金锅铲冠冕",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tactician's Kitchen",
+     "target": "锅铲厨房",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tacticians Crown",
+     "target": "金铲铲冠冕",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tacticians Shield",
+     "target": "金锅锅冠冕",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Take One With Ya",
+     "target": "带一个走",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Talisman of Ascension",
+     "target": "飞升护符",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Taric",
+     "target": "塔里克",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tattered Armor",
+     "target": "衣衫褴褛",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Team Building",
+     "target": "阵容构筑",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tear Of The Goddess",
+     "target": "女神之泪",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Teemo",
+     "target": "提莫",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Terraforming",
+     "target": "生态改造",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "The Golden Dragon",
+     "target": "金霖龙",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "The Golden Egg",
+     "target": "金蛋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "The Indomitable",
+     "target": "顽强不屈",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "The Tower",
+     "target": "高塔",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "The Trait Tree",
+     "target": "羁绊树",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "The Trait Tree+",
+     "target": "羁绊树+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Thief's Gloves",
+     "target": "窃贼手套",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Thingamajig Bag",
+     "target": "小装置包",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Thingamajig Jar",
+     "target": "小装置罐",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Thingamajig Sack",
+     "target": "小装置袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Thornmaiden",
+     "target": "荆棘之兴",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Three Me",
+     "target": "对影成三",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tiger's Visit",
+     "target": "猛虎降临",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Time Skip",
+     "target": "时间跳跃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Titan's Resolve",
+     "target": "泰坦的坚决",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Titanic Hydra",
+     "target": "巨型九头蛇",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tons of Stats!",
+     "target": "成吨的属性",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Trade Sector",
+     "target": "DD街区",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Trade Sector+",
+     "target": "DD街区+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Training Yard",
+     "target": "训练场",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Trait Ladder",
+     "target": "羁绊天梯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Treetop Archers",
+     "target": "树顶弓箭手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tremors",
+     "target": "地动山摇",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Tristana",
+     "target": "崔丝塔娜",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Trophy Hunter",
+     "target": "猎手的黄金之路",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Truce",
+     "target": "休战",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Turtle's Visit",
+     "target": "灵龟降临",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Twin Guardians",
+     "target": "双子守护神",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "U.R.F",
+     "target": "厨神阿福",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Ultra Ascension",
+     "target": "终极飞升",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Unrivaled",
+     "target": "世纪和解",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Upward Mobility",
+     "target": "上进心",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Urf's Grab Bag",
+     "target": "阿福的百宝袋",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Vanguard",
+     "target": "重装战士",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Vanguard Emblem",
+     "target": "重装战士纹章",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Varus",
+     "target": "韦鲁斯",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Veigar",
+     "target": "维迦",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Verdant Vitality",
+     "target": "绿意盎然",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Verticality I",
+     "target": "纵深 I",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Verticality II",
+     "target": "纵深 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Verticality III",
+     "target": "纵深 III",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Vi",
+     "target": "蔚",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Void Gauntlet",
+     "target": "虚空护手",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Void Staff",
+     "target": "虚空之杖",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Wand Overflow",
+     "target": "法杖溢流",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Warmogs Armor",
+     "target": "狂徒铠甲",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Warpath",
+     "target": "征战之路",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Warwick",
+     "target": "沃里克",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "We Stick Together",
+     "target": "水乳交融",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Weight The Worth",
+     "target": "等待得值",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Wisp Rebate",
+     "target": "仙灵报恩",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Wisp Rebate+",
+     "target": "仙灵报恩+",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Wit's End",
+     "target": "智慧末刃",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Worth the Wait",
+     "target": "值得等待",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Worth the Wait II",
+     "target": "值得等待 II",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Woven Magic",
+     "target": "纺织魔法",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Wrapped In Thorns",
+     "target": "荆棘环身",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Xayah",
+     "target": "霞",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Yordle Spirit",
+     "target": "约德尔之灵",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Yorick",
+     "target": "约里克",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Young and Wild and Free",
+     "target": "不拘一格",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Yunara",
+     "target": "芸阿娜",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Zhonya's Paradox",
+     "target": "中娅悖论",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "Zyra",
+     "target": "婕拉",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "交给运气",
+     "target": "交给运气",
+     "aliases": [],
+     "context": ""
+    },
+    {
+     "source": "四费增援",
+     "target": "四费增援",
+     "aliases": [],
+     "context": ""
+    }
+   ]
+  }
+ ]
+}
