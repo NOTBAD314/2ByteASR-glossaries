@@ -2,6 +2,6 @@
   "schema": "2byteasr-signature/1",
   "algorithm": "ed25519",
   "key_id": "ca0787882b1f6c4d",
-  "signed_sha256": "f97507a8c85bf455173b4565393b0ef43b5c2666e6a7b08a5dceed5480f1d7a2",
-  "signature": "p2Ga0Zq4m1CMhgBZ1cYLHTF7ZYXIpNIg6Kq6mJs8TYQg4dpJIATClwCgzHbAyU/MEj/0ZlVbzXAch+lo6oHJDQ=="
+  "signed_sha256": "7f1ffee8635fa3736cd03d05016b890c9a989edbcf335c4ac32985b7ee3f247f",
+  "signature": "xtBhE8sUWSRikUDze9BoJCdWGeTx/5vdlDPaHSGrDI5tNo+CdgXA41zroA9DsIs+pAVvBHna8R1Irm1X1MlyDQ=="
 }

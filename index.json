@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "serial": 2,
- "generated": "2026-11-04",
+ "serial": 3,
+ "generated": "2026-12-30",
  "license": "CC0-1.0",
  "libraries": [
   {
@@ -18,6 +18,23 @@
    "authors": [],
    "note": "干员、首领、四号谷地与武陵地区、集成工业术语；含 1.6。",
    "updated": "2026-10-17"
+  },
+  {
+   "id": "embodied-ai",
+   "game": "具身智能",
+   "title": "具身智能",
+   "version": 1,
+   "rows": 147,
+   "aliases": 27,
+   "path": "libraries/embodied-ai.json",
+   "sha256": "50b1c7417cb77df07f3507b94063a83223eb88ab5ad1505cb7a5e8c786623538",
+   "size": 12864,
+   "license": "CC0-1.0",
+   "authors": [
+    "晰酥酥"
+   ],
+   "note": "这些词来自我实际剪辑具身智能线上课程积累的内容",
+   "updated": "2026-12-30"
   },
   {
    "id": "genshin-impact",

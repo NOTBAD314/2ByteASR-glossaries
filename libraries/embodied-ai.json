@@ -1,0 +1,750 @@
+{
+ "schema": 1,
+ "id": "embodied-ai",
+ "game": "具身智能",
+ "title": "具身智能",
+ "version": 1,
+ "authors": [
+  "晰酥酥"
+ ],
+ "license": "CC0-1.0",
+ "note": "这些词来自我实际剪辑具身智能线上课程积累的内容",
+ "updated": "2026-12-30",
+ "mappings": [
+  {
+   "from": "AWR",
+   "to": "AWR",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Actor",
+   "to": "Actor",
+   "category": "模型与算法"
+  },
+  {
+   "from": "BPE",
+   "to": "BPE",
+   "category": "模型与算法"
+  },
+  {
+   "from": "CUDA",
+   "to": "CUDA",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Colab",
+   "to": "Colab",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "Critic",
+   "to": "Critic",
+   "category": "模型与算法"
+  },
+  {
+   "from": "DCT",
+   "to": "DCT",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Diffusion Policy",
+   "to": "Diffusion Policy",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Flow Matching",
+   "to": "Flow Matching",
+   "category": "模型与算法"
+  },
+  {
+   "from": "G1",
+   "to": "G1",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "GAE",
+   "to": "GAE",
+   "category": "模型与算法"
+  },
+  {
+   "from": "GR00T",
+   "to": "GR00T",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "Gemma",
+   "to": "Gemma",
+   "category": "模型与算法"
+  },
+  {
+   "from": "GitHub",
+   "to": "GitHub",
+   "category": "模型与算法"
+  },
+  {
+   "from": "HDF5",
+   "to": "HDF5",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "Hugging Face",
+   "to": "Hugging Face",
+   "category": "模型与算法"
+  },
+  {
+   "from": "哈根 face",
+   "to": "Hugging Face",
+   "category": "具身专名"
+  },
+  {
+   "from": "Isaac Lab",
+   "to": "Isaac Lab",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "Isaac Sim",
+   "to": "Isaac Sim",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "JAX",
+   "to": "JAX",
+   "category": "模型与算法"
+  },
+  {
+   "from": "JSON",
+   "to": "JSON",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "Jupyter",
+   "to": "Jupyter",
+   "category": "模型与算法"
+  },
+  {
+   "from": "LIBERO",
+   "to": "LIBERO",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "reveral",
+   "to": "LIBERO",
+   "category": "具身专名"
+  },
+  {
+   "from": "riberal",
+   "to": "LIBERO",
+   "category": "具身专名"
+  },
+  {
+   "from": "LIBERO-Long",
+   "to": "LIBERO-Long",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "LLM",
+   "to": "LLM",
+   "category": "模型与算法"
+  },
+  {
+   "from": "LeRobot",
+   "to": "LeRobot",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "railboard",
+   "to": "LeRobot",
+   "category": "具身专名"
+  },
+  {
+   "from": "LoRA",
+   "to": "LoRA",
+   "category": "模型与算法"
+  },
+  {
+   "from": "MAE",
+   "to": "MAE",
+   "category": "模型与算法"
+  },
+  {
+   "from": "MSE",
+   "to": "MSE",
+   "category": "模型与算法"
+  },
+  {
+   "from": "MicroDuck",
+   "to": "MicroDuck",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "microdark",
+   "to": "MicroDuck",
+   "category": "具身专名"
+  },
+  {
+   "from": "Miniconda",
+   "to": "Miniconda",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "MuJoCo",
+   "to": "MuJoCo",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "Mujuco",
+   "to": "MuJoCo",
+   "category": "具身专名"
+  },
+  {
+   "from": "某九狗",
+   "to": "MuJoCo",
+   "category": "具身专名"
+  },
+  {
+   "from": "某周国",
+   "to": "MuJoCo",
+   "category": "具身专名"
+  },
+  {
+   "from": "母交狗",
+   "to": "MuJoCo",
+   "category": "具身专名"
+  },
+  {
+   "from": "母揪狗",
+   "to": "MuJoCo",
+   "category": "具身专名"
+  },
+  {
+   "from": "母纠狗",
+   "to": "MuJoCo",
+   "category": "具身专名"
+  },
+  {
+   "from": "NVIDIA",
+   "to": "NVIDIA",
+   "category": "模型与算法"
+  },
+  {
+   "from": "NumPy",
+   "to": "NumPy",
+   "category": "模型与算法"
+  },
+  {
+   "from": "ONNX",
+   "to": "ONNX",
+   "category": "模型与算法"
+  },
+  {
+   "from": "OpenCV",
+   "to": "OpenCV",
+   "category": "模型与算法"
+  },
+  {
+   "from": "OpenVLA",
+   "to": "OpenVLA",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "PPO",
+   "to": "PPO",
+   "category": "模型与算法"
+  },
+  {
+   "from": "PaliGemma",
+   "to": "PaliGemma",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Parquet",
+   "to": "Parquet",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "PowerShell",
+   "to": "PowerShell",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "PyTorch",
+   "to": "PyTorch",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Python",
+   "to": "Python",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "RECAP",
+   "to": "RECAP",
+   "category": "模型与算法"
+  },
+  {
+   "from": "RMSE",
+   "to": "RMSE",
+   "category": "模型与算法"
+  },
+  {
+   "from": "ROS",
+   "to": "ROS",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "ROS 2",
+   "to": "ROS 2",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "RT-2",
+   "to": "RT-2",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "RealSense",
+   "to": "RealSense",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "Run All",
+   "to": "Run All",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "SLAM",
+   "to": "SLAM",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "SSH",
+   "to": "SSH",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "Select Kernel",
+   "to": "Select Kernel",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "SigLIP",
+   "to": "SigLIP",
+   "category": "模型与算法"
+  },
+  {
+   "from": "Sim-to-Real",
+   "to": "Sim-to-Real",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "SmolVLA",
+   "to": "SmolVLA",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "small vioa",
+   "to": "SmolVLA",
+   "category": "具身专名"
+  },
+  {
+   "from": "small vlay",
+   "to": "SmolVLA",
+   "category": "具身专名"
+  },
+  {
+   "from": "small voa",
+   "to": "SmolVLA",
+   "category": "具身专名"
+  },
+  {
+   "from": "SuperMimic",
+   "to": "SuperMimic",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "UMI",
+   "to": "UMI",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "Ubuntu",
+   "to": "Ubuntu",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "钨钢兔",
+   "to": "Ubuntu",
+   "category": "具身专名"
+  },
+  {
+   "from": "VLA",
+   "to": "VLA",
+   "category": "模型与算法"
+  },
+  {
+   "from": "VLM",
+   "to": "VLM",
+   "category": "模型与算法"
+  },
+  {
+   "from": "VLN",
+   "to": "VLN",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "VS Code",
+   "to": "VS Code",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "VSLAM",
+   "to": "VSLAM",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "WAM",
+   "to": "WAM",
+   "category": "模型与算法"
+  },
+  {
+   "from": "YOLO",
+   "to": "YOLO",
+   "category": "模型与算法"
+  },
+  {
+   "from": "action horizon",
+   "to": "action horizon",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "attention mask",
+   "to": "attention mask",
+   "category": "模型与算法"
+  },
+  {
+   "from": "checkpoint",
+   "to": "checkpoint",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "classroom_runtime",
+   "to": "classroom_runtime",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "conda",
+   "to": "conda",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "episode",
+   "to": "episode",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "gripper",
+   "to": "gripper",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "id_ed25519",
+   "to": "id_ed25519",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "ipykernel",
+   "to": "ipykernel",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "mjlab",
+   "to": "mjlab",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "padding",
+   "to": "padding",
+   "category": "模型与算法"
+  },
+  {
+   "from": "qpos",
+   "to": "qpos",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "replan_steps",
+   "to": "replan_steps",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "rollout",
+   "to": "rollout",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "rsl-rl",
+   "to": "rsl-rl",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "ssh-copy-id",
+   "to": "ssh-copy-id",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "ssh-keygen",
+   "to": "ssh-keygen",
+   "category": "工具与开发环境"
+  },
+  {
+   "from": "token",
+   "to": "token",
+   "category": "模型与算法"
+  },
+  {
+   "from": "π*0.6",
+   "to": "π*0.6",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "π0",
+   "to": "π0",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "π0.5",
+   "to": "π0.5",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "拍零点五",
+   "to": "π0.5",
+   "category": "具身专名"
+  },
+  {
+   "from": "派零点五",
+   "to": "π0.5",
+   "category": "具身专名"
+  },
+  {
+   "from": "π0.6",
+   "to": "π0.6",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "派零点六",
+   "to": "π0.6",
+   "category": "具身专名"
+  },
+  {
+   "from": "π0.7",
+   "to": "π0.7",
+   "category": "机器人与仿真"
+  },
+  {
+   "from": "拍零点七",
+   "to": "π0.7",
+   "category": "具身专名"
+  },
+  {
+   "from": "派零点七",
+   "to": "π0.7",
+   "category": "具身专名"
+  },
+  {
+   "from": "仿真摇钞",
+   "to": "仿真遥操",
+   "category": "具身专名"
+  },
+  {
+   "from": "傅利叶",
+   "to": "傅利叶",
+   "category": "具身智能"
+  },
+  {
+   "from": "具身智能",
+   "to": "具身智能",
+   "category": "具身智能"
+  },
+  {
+   "from": "剧生智能",
+   "to": "具身智能",
+   "category": "具身专名"
+  },
+  {
+   "from": "巨声智能",
+   "to": "具身智能",
+   "category": "具身专名"
+  },
+  {
+   "from": "巨生智能",
+   "to": "具身智能",
+   "category": "专名"
+  },
+  {
+   "from": "据生智能",
+   "to": "具身智能",
+   "category": "具身专名"
+  },
+  {
+   "from": "分词器",
+   "to": "分词器",
+   "category": "具身智能"
+  },
+  {
+   "from": "前视",
+   "to": "前视",
+   "category": "具身智能"
+  },
+  {
+   "from": "动作块",
+   "to": "动作块",
+   "category": "具身智能"
+  },
+  {
+   "from": "反归一化",
+   "to": "反归一化",
+   "category": "具身智能"
+  },
+  {
+   "from": "夹爪",
+   "to": "夹爪",
+   "category": "具身智能"
+  },
+  {
+   "from": "学习率",
+   "to": "学习率",
+   "category": "具身智能"
+  },
+  {
+   "from": "宇树",
+   "to": "宇树",
+   "category": "具身智能"
+  },
+  {
+   "from": "帕西尼",
+   "to": "帕西尼",
+   "category": "具身智能"
+  },
+  {
+   "from": "强化学习",
+   "to": "强化学习",
+   "category": "具身智能"
+  },
+  {
+   "from": "归一化",
+   "to": "归一化",
+   "category": "具身智能"
+  },
+  {
+   "from": "感知",
+   "to": "感知",
+   "category": "具身智能"
+  },
+  {
+   "from": "损失函数",
+   "to": "损失函数",
+   "category": "具身智能"
+  },
+  {
+   "from": "数据采集",
+   "to": "数据采集",
+   "category": "具身智能"
+  },
+  {
+   "from": "数据链路",
+   "to": "数据链路",
+   "category": "具身智能"
+  },
+  {
+   "from": "智元",
+   "to": "智元",
+   "category": "具身智能"
+  },
+  {
+   "from": "末端执行器",
+   "to": "末端执行器",
+   "category": "具身智能"
+  },
+  {
+   "from": "机械臂",
+   "to": "机械臂",
+   "category": "具身智能"
+  },
+  {
+   "from": "校验的教验码",
+   "to": "校验的校验码",
+   "category": "具身专名"
+  },
+  {
+   "from": "梯度下降",
+   "to": "梯度下降",
+   "category": "具身智能"
+  },
+  {
+   "from": "模仿学习",
+   "to": "模仿学习",
+   "category": "具身智能"
+  },
+  {
+   "from": "注意力机制",
+   "to": "注意力机制",
+   "category": "具身智能"
+  },
+  {
+   "from": "真机摇钞",
+   "to": "真机遥操",
+   "category": "具身专名"
+  },
+  {
+   "from": "示教",
+   "to": "示教",
+   "category": "具身智能"
+  },
+  {
+   "from": "策略梯度",
+   "to": "策略梯度",
+   "category": "具身智能"
+  },
+  {
+   "from": "腕视",
+   "to": "腕视",
+   "category": "具身智能"
+  },
+  {
+   "from": "视觉语言模型",
+   "to": "视觉语言模型",
+   "category": "具身智能"
+  },
+  {
+   "from": "训练集",
+   "to": "训练集",
+   "category": "具身智能"
+  },
+  {
+   "from": "越疆",
+   "to": "越疆",
+   "category": "具身智能"
+  },
+  {
+   "from": "轨迹",
+   "to": "轨迹",
+   "category": "具身智能"
+  },
+  {
+   "from": "逐际动力",
+   "to": "逐际动力",
+   "category": "具身智能"
+  },
+  {
+   "from": "遥操",
+   "to": "遥操",
+   "category": "具身智能"
+  },
+  {
+   "from": "验证集",
+   "to": "验证集",
+   "category": "具身智能"
+  }
+ ]
+}
